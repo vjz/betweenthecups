@@ -1,26 +1,125 @@
 {
-  "generatedAt": "2026-11-27T21:56:52.474Z",
-  "date": "2026-11-27",
+  "generatedAt": "2026-11-28T20:53:59.664Z",
+  "date": "2026-11-28",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [
     {
-      "id": "espn-401879225",
-      "kickoffUtc": "2026-11-27T20:00Z",
-      "competition": "Premier League",
-      "homeTeam": "Nottingham Forest",
-      "awayTeam": "Chelsea",
+      "id": "espn-401884722",
+      "kickoffUtc": "2026-11-28T14:30Z",
+      "competition": "Bundesliga",
+      "homeTeam": "Hamburg SV",
+      "awayTeam": "Bayern Munich",
       "starNames": [
-        "Cole Palmer"
+        "Harry Kane",
+        "Jamal Musiala"
       ],
-      "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+      "whyWatch": "Hamburg SV vs Bayern Munich features Harry Kane, Jamal Musiala for World Cup fans.",
       "watchUs": [
-        "USA Net",
-        "Universo",
-        "NBC",
-        "Peacock"
+        "Fandango",
+        "ESPN+"
+      ],
+      "score": 68,
+      "excitement": 3
+    },
+    {
+      "id": "espn-401882789",
+      "kickoffUtc": "2026-11-28T20:00Z",
+      "competition": "La Liga",
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Alavés",
+      "starNames": [
+        "Jude Bellingham",
+        "Kylian Mbappe",
+        "Vinicius Junior"
+      ],
+      "whyWatch": "Real Madrid vs Alavés features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+      "watchUs": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "score": 68,
+      "excitement": 3
+    },
+    {
+      "id": "espn-401933727",
+      "kickoffUtc": "2026-11-28T01:00Z",
+      "competition": "MLS",
+      "homeTeam": "Columbus Crew",
+      "awayTeam": "Inter Miami CF",
+      "starNames": [
+        "Lionel Messi"
+      ],
+      "whyWatch": "Worth a look for Lionel Messi, with matchup quality deciding how high it ranks.",
+      "watchUs": [
+        "FS1",
+        "Apple TV",
+        "MLS Season Pass"
+      ],
+      "score": 41,
+      "excitement": 2
+    },
+    {
+      "id": "espn-401900442",
+      "kickoffUtc": "2026-11-28T12:15Z",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Al Hazem",
+      "awayTeam": "Al Nassr",
+      "starNames": [
+        "Cristiano Ronaldo"
+      ],
+      "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+      "watchUs": [],
+      "score": 40,
+      "excitement": 2
+    },
+    {
+      "id": "espn-401882793",
+      "kickoffUtc": "2026-11-28T17:30Z",
+      "competition": "La Liga",
+      "homeTeam": "Elche",
+      "awayTeam": "Atlético Madrid",
+      "starNames": [
+        "Julian Alvarez"
+      ],
+      "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
+      "watchUs": [
+        "ESPN Deportes",
+        "ESPN+"
       ],
       "score": 36,
+      "excitement": 1
+    },
+    {
+      "id": "espn-401874977",
+      "kickoffUtc": "2026-11-28T19:45Z",
+      "competition": "Serie A",
+      "homeTeam": "Internazionale",
+      "awayTeam": "Genoa",
+      "starNames": [
+        "Lautaro Martinez"
+      ],
+      "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+      "watchUs": [
+        "Paramount+"
+      ],
+      "score": 33,
+      "excitement": 1
+    },
+    {
+      "id": "espn-401876387",
+      "kickoffUtc": "2026-11-28T19:45Z",
+      "competition": "Ligue 1",
+      "homeTeam": "Paris Saint-Germain",
+      "awayTeam": "Lorient",
+      "starNames": [
+        "Ousmane Dembele"
+      ],
+      "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+      "watchUs": [
+        "beIN Sports"
+      ],
+      "score": 31,
       "excitement": 1
     }
   ],
@@ -31,22 +130,121 @@
       "description": "Tracked matches on today’s slate.",
       "matches": [
         {
-          "id": "espn-401879225",
-          "kickoffUtc": "2026-11-27T20:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Nottingham Forest",
-          "awayTeam": "Chelsea",
+          "id": "espn-401884722",
+          "kickoffUtc": "2026-11-28T14:30Z",
+          "competition": "Bundesliga",
+          "homeTeam": "Hamburg SV",
+          "awayTeam": "Bayern Munich",
           "starNames": [
-            "Cole Palmer"
+            "Harry Kane",
+            "Jamal Musiala"
           ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+          "whyWatch": "Hamburg SV vs Bayern Munich features Harry Kane, Jamal Musiala for World Cup fans.",
           "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
+            "Fandango",
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401882789",
+          "kickoffUtc": "2026-11-28T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Real Madrid",
+          "awayTeam": "Alavés",
+          "starNames": [
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Vinicius Junior"
+          ],
+          "whyWatch": "Real Madrid vs Alavés features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+          "watchUs": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401933727",
+          "kickoffUtc": "2026-11-28T01:00Z",
+          "competition": "MLS",
+          "homeTeam": "Columbus Crew",
+          "awayTeam": "Inter Miami CF",
+          "starNames": [
+            "Lionel Messi"
+          ],
+          "whyWatch": "Worth a look for Lionel Messi, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "FS1",
+            "Apple TV",
+            "MLS Season Pass"
+          ],
+          "score": 41,
+          "excitement": 2
+        },
+        {
+          "id": "espn-401900442",
+          "kickoffUtc": "2026-11-28T12:15Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Hazem",
+          "awayTeam": "Al Nassr",
+          "starNames": [
+            "Cristiano Ronaldo"
+          ],
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
+        },
+        {
+          "id": "espn-401882793",
+          "kickoffUtc": "2026-11-28T17:30Z",
+          "competition": "La Liga",
+          "homeTeam": "Elche",
+          "awayTeam": "Atlético Madrid",
+          "starNames": [
+            "Julian Alvarez"
+          ],
+          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "ESPN Deportes",
+            "ESPN+"
           ],
           "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401874977",
+          "kickoffUtc": "2026-11-28T19:45Z",
+          "competition": "Serie A",
+          "homeTeam": "Internazionale",
+          "awayTeam": "Genoa",
+          "starNames": [
+            "Lautaro Martinez"
+          ],
+          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401876387",
+          "kickoffUtc": "2026-11-28T19:45Z",
+          "competition": "Ligue 1",
+          "homeTeam": "Paris Saint-Germain",
+          "awayTeam": "Lorient",
+          "starNames": [
+            "Ousmane Dembele"
+          ],
+          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "beIN Sports"
+          ],
+          "score": 31,
           "excitement": 1
         }
       ]
@@ -237,6 +435,23 @@
           "excitement": 3
         },
         {
+          "id": "espn-401884718",
+          "kickoffUtc": "2026-12-04T19:30Z",
+          "competition": "Bundesliga",
+          "homeTeam": "Bayern Munich",
+          "awayTeam": "SC Paderborn 07",
+          "starNames": [
+            "Harry Kane",
+            "Jamal Musiala"
+          ],
+          "whyWatch": "Bayern Munich vs SC Paderborn 07 features Harry Kane, Jamal Musiala for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401933727",
           "kickoffUtc": "2026-11-28T01:00Z",
           "competition": "MLS",
@@ -314,23 +529,18 @@
           "excitement": 2
         },
         {
-          "id": "espn-401879225",
-          "kickoffUtc": "2026-11-27T20:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Nottingham Forest",
-          "awayTeam": "Chelsea",
+          "id": "espn-401900441",
+          "kickoffUtc": "2026-12-04T17:30Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Nassr",
+          "awayTeam": "Al Qadsiah",
           "starNames": [
-            "Cole Palmer"
+            "Cristiano Ronaldo"
           ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 36,
-          "excitement": 1
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
         },
         {
           "id": "espn-401882793",
@@ -438,6 +648,22 @@
           "competition": "Ligue 1",
           "homeTeam": "Paris Saint-Germain",
           "awayTeam": "Lorient",
+          "starNames": [
+            "Ousmane Dembele"
+          ],
+          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "beIN Sports"
+          ],
+          "score": 31,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401876378",
+          "kickoffUtc": "2026-12-04T19:45Z",
+          "competition": "Ligue 1",
+          "homeTeam": "Toulouse",
+          "awayTeam": "Paris Saint-Germain",
           "starNames": [
             "Ousmane Dembele"
           ],
@@ -1172,25 +1398,6 @@
           "excitement": 2
         },
         {
-          "id": "espn-401879225",
-          "kickoffUtc": "2026-11-27T20:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Nottingham Forest",
-          "awayTeam": "Chelsea",
-          "starNames": [
-            "Cole Palmer"
-          ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 36,
-          "excitement": 1
-        },
-        {
           "id": "espn-401882793",
           "kickoffUtc": "2026-11-28T17:30Z",
           "competition": "La Liga",
@@ -1351,6 +1558,40 @@
             "Cole Palmer"
           ],
           "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401878736",
+          "kickoffUtc": "2026-12-27T14:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Coventry City",
+          "awayTeam": "Chelsea",
+          "starNames": [
+            "Cole Palmer"
+          ],
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401878735",
+          "kickoffUtc": "2026-12-27T19:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Crystal Palace",
+          "awayTeam": "Arsenal",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "NBC",
             "Peacock"
