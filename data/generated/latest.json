@@ -1,82 +1,79 @@
 {
-  "generatedAt": "2026-12-09T00:03:51.930Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-10T04:06:54.186Z",
+  "date": "2026-12-09",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [
     {
-      "id": "espn-401915285",
-      "kickoffUtc": "2026-12-08T20:00Z",
+      "id": "espn-401915367",
+      "kickoffUtc": "2026-12-09T20:00Z",
       "competition": "UEFA Champions League",
-      "homeTeam": "Barcelona",
-      "awayTeam": "Manchester City",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Real Madrid",
       "starNames": [
-        "Erling Haaland",
-        "Lamine Yamal",
-        "Pedri",
-        "Raphinha",
-        "Robert Lewandowski",
-        "Rodri",
-        "Ferran Torres",
-        "Pau Cubarsi"
+        "Jude Bellingham",
+        "Kylian Mbappe",
+        "Vinicius Junior",
+        "Bukayo Saka"
       ],
-      "whyWatch": "Barcelona and Manchester City put Erling Haaland, Lamine Yamal, Pedri, Raphinha in the same match.",
+      "whyWatch": "Arsenal and Real Madrid put Jude Bellingham, Kylian Mbappe, Vinicius Junior, Bukayo Saka in the same match.",
       "watchUs": [
         "Paramount+",
-        "ESPN+",
         "NBC",
-        "Peacock"
+        "Peacock",
+        "ESPN+"
       ],
       "score": 100,
       "excitement": 5
     },
     {
-      "id": "espn-401915284",
-      "kickoffUtc": "2026-12-08T20:00Z",
+      "id": "espn-401915369",
+      "kickoffUtc": "2026-12-09T20:00Z",
       "competition": "UEFA Champions League",
-      "homeTeam": "Bayern Munich",
-      "awayTeam": "Slavia Prague",
+      "homeTeam": "Liverpool",
+      "awayTeam": "FC Porto",
       "starNames": [
-        "Harry Kane",
-        "Jamal Musiala"
+        "Mohamed Salah",
+        "Florian Wirtz"
       ],
-      "whyWatch": "Bayern Munich vs Slavia Prague features Harry Kane, Jamal Musiala for World Cup fans.",
+      "whyWatch": "Liverpool vs FC Porto features Mohamed Salah, Florian Wirtz for World Cup fans.",
       "watchUs": [
         "Paramount+",
-        "ESPN+"
+        "NBC",
+        "Peacock"
       ],
       "score": 63,
       "excitement": 3
     },
     {
-      "id": "espn-401915286",
-      "kickoffUtc": "2026-12-08T20:00Z",
+      "id": "espn-401915368",
+      "kickoffUtc": "2026-12-09T20:00Z",
       "competition": "UEFA Champions League",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Paris Saint-Germain",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Internazionale",
       "starNames": [
-        "Ousmane Dembele"
+        "Lautaro Martinez"
       ],
-      "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+      "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
       "watchUs": [
-        "Paramount+",
-        "beIN Sports"
+        "Paramount+"
       ],
       "score": 26,
       "excitement": 1
     },
     {
-      "id": "espn-401915287",
-      "kickoffUtc": "2026-12-08T20:00Z",
+      "id": "espn-401915366",
+      "kickoffUtc": "2026-12-09T20:00Z",
       "competition": "UEFA Champions League",
-      "homeTeam": "Napoli",
-      "awayTeam": "Club Brugge",
+      "homeTeam": "PSV Eindhoven",
+      "awayTeam": "Atlético Madrid",
       "starNames": [
-        "Kevin De Bruyne"
+        "Julian Alvarez"
       ],
-      "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+      "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
       "watchUs": [
-        "Paramount+"
+        "Paramount+",
+        "ESPN+"
       ],
       "score": 26,
       "excitement": 1
@@ -89,78 +86,75 @@
       "description": "Tracked matches on today’s slate.",
       "matches": [
         {
-          "id": "espn-401915285",
-          "kickoffUtc": "2026-12-08T20:00Z",
+          "id": "espn-401915367",
+          "kickoffUtc": "2026-12-09T20:00Z",
           "competition": "UEFA Champions League",
-          "homeTeam": "Barcelona",
-          "awayTeam": "Manchester City",
+          "homeTeam": "Arsenal",
+          "awayTeam": "Real Madrid",
           "starNames": [
-            "Erling Haaland",
-            "Lamine Yamal",
-            "Pedri",
-            "Raphinha",
-            "Robert Lewandowski",
-            "Rodri",
-            "Ferran Torres",
-            "Pau Cubarsi"
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Vinicius Junior",
+            "Bukayo Saka"
           ],
-          "whyWatch": "Barcelona and Manchester City put Erling Haaland, Lamine Yamal, Pedri, Raphinha in the same match.",
+          "whyWatch": "Arsenal and Real Madrid put Jude Bellingham, Kylian Mbappe, Vinicius Junior, Bukayo Saka in the same match.",
           "watchUs": [
             "Paramount+",
-            "ESPN+",
             "NBC",
-            "Peacock"
+            "Peacock",
+            "ESPN+"
           ],
           "score": 100,
           "excitement": 5
         },
         {
-          "id": "espn-401915284",
-          "kickoffUtc": "2026-12-08T20:00Z",
+          "id": "espn-401915369",
+          "kickoffUtc": "2026-12-09T20:00Z",
           "competition": "UEFA Champions League",
-          "homeTeam": "Bayern Munich",
-          "awayTeam": "Slavia Prague",
+          "homeTeam": "Liverpool",
+          "awayTeam": "FC Porto",
           "starNames": [
-            "Harry Kane",
-            "Jamal Musiala"
+            "Mohamed Salah",
+            "Florian Wirtz"
           ],
-          "whyWatch": "Bayern Munich vs Slavia Prague features Harry Kane, Jamal Musiala for World Cup fans.",
+          "whyWatch": "Liverpool vs FC Porto features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
             "Paramount+",
-            "ESPN+"
+            "NBC",
+            "Peacock"
           ],
           "score": 63,
           "excitement": 3
         },
         {
-          "id": "espn-401915286",
-          "kickoffUtc": "2026-12-08T20:00Z",
+          "id": "espn-401915368",
+          "kickoffUtc": "2026-12-09T20:00Z",
           "competition": "UEFA Champions League",
-          "homeTeam": "Aston Villa",
-          "awayTeam": "Paris Saint-Germain",
+          "homeTeam": "Borussia Dortmund",
+          "awayTeam": "Internazionale",
           "starNames": [
-            "Ousmane Dembele"
+            "Lautaro Martinez"
           ],
-          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "Paramount+",
-            "beIN Sports"
+            "Paramount+"
           ],
           "score": 26,
           "excitement": 1
         },
         {
-          "id": "espn-401915287",
-          "kickoffUtc": "2026-12-08T20:00Z",
+          "id": "espn-401915366",
+          "kickoffUtc": "2026-12-09T20:00Z",
           "competition": "UEFA Champions League",
-          "homeTeam": "Napoli",
-          "awayTeam": "Club Brugge",
+          "homeTeam": "PSV Eindhoven",
+          "awayTeam": "Atlético Madrid",
           "starNames": [
-            "Kevin De Bruyne"
+            "Julian Alvarez"
           ],
-          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "Paramount+"
+            "Paramount+",
+            "ESPN+"
           ],
           "score": 26,
           "excitement": 1
@@ -172,32 +166,6 @@
       "label": "This Week",
       "description": "Best tracked matches over the next seven days.",
       "matches": [
-        {
-          "id": "espn-401915285",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Barcelona",
-          "awayTeam": "Manchester City",
-          "starNames": [
-            "Erling Haaland",
-            "Lamine Yamal",
-            "Pedri",
-            "Raphinha",
-            "Robert Lewandowski",
-            "Rodri",
-            "Ferran Torres",
-            "Pau Cubarsi"
-          ],
-          "whyWatch": "Barcelona and Manchester City put Erling Haaland, Lamine Yamal, Pedri, Raphinha in the same match.",
-          "watchUs": [
-            "Paramount+",
-            "ESPN+",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 100,
-          "excitement": 5
-        },
         {
           "id": "espn-401915367",
           "kickoffUtc": "2026-12-09T20:00Z",
@@ -234,6 +202,7 @@
           "whyWatch": "Manchester City and Chelsea put Erling Haaland, Cole Palmer, Rodri in the same match.",
           "watchUs": [
             "NBC",
+            "Tele",
             "Peacock"
           ],
           "score": 100,
@@ -268,6 +237,8 @@
           ],
           "whyWatch": "Liverpool vs Leeds United features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
+            "USA Net",
+            "Tele",
             "NBC",
             "Peacock"
           ],
@@ -308,6 +279,7 @@
           ],
           "whyWatch": "TSG Hoffenheim vs Bayern Munich features Harry Kane, Jamal Musiala for World Cup fans.",
           "watchUs": [
+            "Fandango",
             "ESPN+"
           ],
           "score": 68,
@@ -330,24 +302,6 @@
             "ESPN+"
           ],
           "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401915284",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Bayern Munich",
-          "awayTeam": "Slavia Prague",
-          "starNames": [
-            "Harry Kane",
-            "Jamal Musiala"
-          ],
-          "whyWatch": "Bayern Munich vs Slavia Prague features Harry Kane, Jamal Musiala for World Cup fans.",
-          "watchUs": [
-            "Paramount+",
-            "ESPN+"
-          ],
-          "score": 63,
           "excitement": 3
         },
         {
@@ -411,8 +365,8 @@
           ],
           "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "NBC",
-            "Peacock"
+            "Peacock",
+            "NBC"
           ],
           "score": 36,
           "excitement": 1
@@ -428,6 +382,7 @@
           ],
           "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "CBSSN",
             "Paramount+"
           ],
           "score": 33,
@@ -444,42 +399,10 @@
           ],
           "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "beIn Sports",
             "beIN Sports"
           ],
           "score": 31,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915286",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Aston Villa",
-          "awayTeam": "Paris Saint-Germain",
-          "starNames": [
-            "Ousmane Dembele"
-          ],
-          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+",
-            "beIN Sports"
-          ],
-          "score": 26,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915287",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Napoli",
-          "awayTeam": "Club Brugge",
-          "starNames": [
-            "Kevin De Bruyne"
-          ],
-          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 26,
           "excitement": 1
         },
         {
@@ -539,32 +462,6 @@
       "description": "Tracked matches over the next 30 days.",
       "matches": [
         {
-          "id": "espn-401915285",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Barcelona",
-          "awayTeam": "Manchester City",
-          "starNames": [
-            "Erling Haaland",
-            "Lamine Yamal",
-            "Pedri",
-            "Raphinha",
-            "Robert Lewandowski",
-            "Rodri",
-            "Ferran Torres",
-            "Pau Cubarsi"
-          ],
-          "whyWatch": "Barcelona and Manchester City put Erling Haaland, Lamine Yamal, Pedri, Raphinha in the same match.",
-          "watchUs": [
-            "Paramount+",
-            "ESPN+",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 100,
-          "excitement": 5
-        },
-        {
           "id": "espn-401915367",
           "kickoffUtc": "2026-12-09T20:00Z",
           "competition": "UEFA Champions League",
@@ -600,6 +497,7 @@
           "whyWatch": "Manchester City and Chelsea put Erling Haaland, Cole Palmer, Rodri in the same match.",
           "watchUs": [
             "NBC",
+            "Tele",
             "Peacock"
           ],
           "score": 100,
@@ -634,6 +532,8 @@
           ],
           "whyWatch": "Liverpool vs Leeds United features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
+            "USA Net",
+            "Tele",
             "NBC",
             "Peacock"
           ],
@@ -674,6 +574,7 @@
           ],
           "whyWatch": "TSG Hoffenheim vs Bayern Munich features Harry Kane, Jamal Musiala for World Cup fans.",
           "watchUs": [
+            "Fandango",
             "ESPN+"
           ],
           "score": 68,
@@ -710,6 +611,7 @@
           ],
           "whyWatch": "Bayern Munich vs Werder Bremen features Harry Kane, Jamal Musiala for World Cup fans.",
           "watchUs": [
+            "Fandango",
             "ESPN+"
           ],
           "score": 68,
@@ -976,24 +878,6 @@
           "excitement": 3
         },
         {
-          "id": "espn-401915284",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Bayern Munich",
-          "awayTeam": "Slavia Prague",
-          "starNames": [
-            "Harry Kane",
-            "Jamal Musiala"
-          ],
-          "whyWatch": "Bayern Munich vs Slavia Prague features Harry Kane, Jamal Musiala for World Cup fans.",
-          "watchUs": [
-            "Paramount+",
-            "ESPN+"
-          ],
-          "score": 63,
-          "excitement": 3
-        },
-        {
           "id": "espn-401915369",
           "kickoffUtc": "2026-12-09T20:00Z",
           "competition": "UEFA Champions League",
@@ -1055,6 +939,20 @@
           "excitement": 2
         },
         {
+          "id": "espn-401900836",
+          "kickoffUtc": "2027-01-07T17:30Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Fateh",
+          "awayTeam": "Al Nassr",
+          "starNames": [
+            "Cristiano Ronaldo"
+          ],
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
+        },
+        {
           "id": "espn-401882776",
           "kickoffUtc": "2026-12-13T13:00Z",
           "competition": "La Liga",
@@ -1082,8 +980,8 @@
           ],
           "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "NBC",
-            "Peacock"
+            "Peacock",
+            "NBC"
           ],
           "score": 36,
           "excitement": 1
@@ -1302,6 +1200,7 @@
           ],
           "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "CBSSN",
             "Paramount+"
           ],
           "score": 33,
@@ -1436,6 +1335,22 @@
           "excitement": 1
         },
         {
+          "id": "espn-401874787",
+          "kickoffUtc": "2027-01-07T19:45Z",
+          "competition": "Serie A",
+          "homeTeam": "Napoli",
+          "awayTeam": "Cagliari",
+          "starNames": [
+            "Kevin De Bruyne"
+          ],
+          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
           "id": "espn-401876370",
           "kickoffUtc": "2026-12-12T16:15Z",
           "competition": "Ligue 1",
@@ -1446,6 +1361,7 @@
           ],
           "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "beIn Sports",
             "beIN Sports"
           ],
           "score": 31,
@@ -1465,39 +1381,6 @@
             "beIN Sports"
           ],
           "score": 31,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915286",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Aston Villa",
-          "awayTeam": "Paris Saint-Germain",
-          "starNames": [
-            "Ousmane Dembele"
-          ],
-          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+",
-            "beIN Sports"
-          ],
-          "score": 26,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915287",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Napoli",
-          "awayTeam": "Club Brugge",
-          "starNames": [
-            "Kevin De Bruyne"
-          ],
-          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 26,
           "excitement": 1
         },
         {
@@ -1557,32 +1440,6 @@
       "description": "Top 10 highest-scoring tracked matches currently on public schedules.",
       "matches": [
         {
-          "id": "espn-401915285",
-          "kickoffUtc": "2026-12-08T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Barcelona",
-          "awayTeam": "Manchester City",
-          "starNames": [
-            "Erling Haaland",
-            "Lamine Yamal",
-            "Pedri",
-            "Raphinha",
-            "Robert Lewandowski",
-            "Rodri",
-            "Ferran Torres",
-            "Pau Cubarsi"
-          ],
-          "whyWatch": "Barcelona and Manchester City put Erling Haaland, Lamine Yamal, Pedri, Raphinha in the same match.",
-          "watchUs": [
-            "Paramount+",
-            "ESPN+",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 100,
-          "excitement": 5
-        },
-        {
           "id": "espn-401915367",
           "kickoffUtc": "2026-12-09T20:00Z",
           "competition": "UEFA Champions League",
@@ -1618,6 +1475,7 @@
           "whyWatch": "Manchester City and Chelsea put Erling Haaland, Cole Palmer, Rodri in the same match.",
           "watchUs": [
             "NBC",
+            "Tele",
             "Peacock"
           ],
           "score": 100,
@@ -1754,6 +1612,30 @@
           "watchUs": [
             "NBC",
             "Peacock"
+          ],
+          "score": 100,
+          "excitement": 5
+        },
+        {
+          "id": "espn-401882579",
+          "kickoffUtc": "2027-05-09T18:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Real Madrid",
+          "awayTeam": "Barcelona",
+          "starNames": [
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Lamine Yamal",
+            "Vinicius Junior",
+            "Pedri",
+            "Raphinha",
+            "Robert Lewandowski",
+            "Ferran Torres",
+            "Pau Cubarsi"
+          ],
+          "whyWatch": "Real Madrid and Barcelona put Jude Bellingham, Kylian Mbappe, Lamine Yamal, Vinicius Junior in the same match.",
+          "watchUs": [
+            "ESPN+"
           ],
           "score": 100,
           "excitement": 5
