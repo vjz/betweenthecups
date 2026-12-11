@@ -1,79 +1,21 @@
 {
-  "generatedAt": "2026-12-10T04:06:54.186Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-11T06:34:20.761Z",
+  "date": "2026-12-10",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [
     {
-      "id": "espn-401915367",
-      "kickoffUtc": "2026-12-09T20:00Z",
-      "competition": "UEFA Champions League",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Real Madrid",
+      "id": "espn-401915493",
+      "kickoffUtc": "2026-12-10T20:00Z",
+      "competition": "UEFA Europa League",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Sunderland",
       "starNames": [
-        "Jude Bellingham",
-        "Kylian Mbappe",
-        "Vinicius Junior",
-        "Bukayo Saka"
+        "Luka Modric"
       ],
-      "whyWatch": "Arsenal and Real Madrid put Jude Bellingham, Kylian Mbappe, Vinicius Junior, Bukayo Saka in the same match.",
-      "watchUs": [
-        "Paramount+",
-        "NBC",
-        "Peacock",
-        "ESPN+"
-      ],
-      "score": 100,
-      "excitement": 5
-    },
-    {
-      "id": "espn-401915369",
-      "kickoffUtc": "2026-12-09T20:00Z",
-      "competition": "UEFA Champions League",
-      "homeTeam": "Liverpool",
-      "awayTeam": "FC Porto",
-      "starNames": [
-        "Mohamed Salah",
-        "Florian Wirtz"
-      ],
-      "whyWatch": "Liverpool vs FC Porto features Mohamed Salah, Florian Wirtz for World Cup fans.",
-      "watchUs": [
-        "Paramount+",
-        "NBC",
-        "Peacock"
-      ],
-      "score": 63,
-      "excitement": 3
-    },
-    {
-      "id": "espn-401915368",
-      "kickoffUtc": "2026-12-09T20:00Z",
-      "competition": "UEFA Champions League",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "Internazionale",
-      "starNames": [
-        "Lautaro Martinez"
-      ],
-      "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+      "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
       "watchUs": [
         "Paramount+"
-      ],
-      "score": 26,
-      "excitement": 1
-    },
-    {
-      "id": "espn-401915366",
-      "kickoffUtc": "2026-12-09T20:00Z",
-      "competition": "UEFA Champions League",
-      "homeTeam": "PSV Eindhoven",
-      "awayTeam": "Atlético Madrid",
-      "starNames": [
-        "Julian Alvarez"
-      ],
-      "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
-      "watchUs": [
-        "Paramount+",
-        "ESPN+"
       ],
       "score": 26,
       "excitement": 1
@@ -86,75 +28,17 @@
       "description": "Tracked matches on today’s slate.",
       "matches": [
         {
-          "id": "espn-401915367",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Arsenal",
-          "awayTeam": "Real Madrid",
+          "id": "espn-401915493",
+          "kickoffUtc": "2026-12-10T20:00Z",
+          "competition": "UEFA Europa League",
+          "homeTeam": "AC Milan",
+          "awayTeam": "Sunderland",
           "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior",
-            "Bukayo Saka"
+            "Luka Modric"
           ],
-          "whyWatch": "Arsenal and Real Madrid put Jude Bellingham, Kylian Mbappe, Vinicius Junior, Bukayo Saka in the same match.",
-          "watchUs": [
-            "Paramount+",
-            "NBC",
-            "Peacock",
-            "ESPN+"
-          ],
-          "score": 100,
-          "excitement": 5
-        },
-        {
-          "id": "espn-401915369",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Liverpool",
-          "awayTeam": "FC Porto",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Liverpool vs FC Porto features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "Paramount+",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 63,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401915368",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Borussia Dortmund",
-          "awayTeam": "Internazionale",
-          "starNames": [
-            "Lautaro Martinez"
-          ],
-          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "Paramount+"
-          ],
-          "score": 26,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915366",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "PSV Eindhoven",
-          "awayTeam": "Atlético Madrid",
-          "starNames": [
-            "Julian Alvarez"
-          ],
-          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+",
-            "ESPN+"
           ],
           "score": 26,
           "excitement": 1
@@ -166,28 +50,6 @@
       "label": "This Week",
       "description": "Best tracked matches over the next seven days.",
       "matches": [
-        {
-          "id": "espn-401915367",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Arsenal",
-          "awayTeam": "Real Madrid",
-          "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior",
-            "Bukayo Saka"
-          ],
-          "whyWatch": "Arsenal and Real Madrid put Jude Bellingham, Kylian Mbappe, Vinicius Junior, Bukayo Saka in the same match.",
-          "watchUs": [
-            "Paramount+",
-            "NBC",
-            "Peacock",
-            "ESPN+"
-          ],
-          "score": 100,
-          "excitement": 5
-        },
         {
           "id": "espn-401878742",
           "kickoffUtc": "2026-12-12T17:30Z",
@@ -305,30 +167,25 @@
           "excitement": 3
         },
         {
-          "id": "espn-401915369",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Liverpool",
-          "awayTeam": "FC Porto",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Liverpool vs FC Porto features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "Paramount+",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 63,
-          "excitement": 3
-        },
-        {
           "id": "espn-401900858",
           "kickoffUtc": "2026-12-12T17:30Z",
           "competition": "Saudi Pro League",
           "homeTeam": "Al Nassr",
           "awayTeam": "Al Shabab",
+          "starNames": [
+            "Cristiano Ronaldo"
+          ],
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
+        },
+        {
+          "id": "espn-401900852",
+          "kickoffUtc": "2026-12-16T17:30Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Fayha",
+          "awayTeam": "Al Nassr",
           "starNames": [
             "Cristiano Ronaldo"
           ],
@@ -406,39 +263,6 @@
           "excitement": 1
         },
         {
-          "id": "espn-401915368",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Borussia Dortmund",
-          "awayTeam": "Internazionale",
-          "starNames": [
-            "Lautaro Martinez"
-          ],
-          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 26,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915366",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "PSV Eindhoven",
-          "awayTeam": "Atlético Madrid",
-          "starNames": [
-            "Julian Alvarez"
-          ],
-          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+",
-            "ESPN+"
-          ],
-          "score": 26,
-          "excitement": 1
-        },
-        {
           "id": "espn-401915493",
           "kickoffUtc": "2026-12-10T20:00Z",
           "competition": "UEFA Europa League",
@@ -461,28 +285,6 @@
       "label": "This Month",
       "description": "Tracked matches over the next 30 days.",
       "matches": [
-        {
-          "id": "espn-401915367",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Arsenal",
-          "awayTeam": "Real Madrid",
-          "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior",
-            "Bukayo Saka"
-          ],
-          "whyWatch": "Arsenal and Real Madrid put Jude Bellingham, Kylian Mbappe, Vinicius Junior, Bukayo Saka in the same match.",
-          "watchUs": [
-            "Paramount+",
-            "NBC",
-            "Peacock",
-            "ESPN+"
-          ],
-          "score": 100,
-          "excitement": 5
-        },
         {
           "id": "espn-401878742",
           "kickoffUtc": "2026-12-12T17:30Z",
@@ -875,25 +677,6 @@
             "Peacock"
           ],
           "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401915369",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Liverpool",
-          "awayTeam": "FC Porto",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Liverpool vs FC Porto features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "Paramount+",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 63,
           "excitement": 3
         },
         {
@@ -1384,39 +1167,6 @@
           "excitement": 1
         },
         {
-          "id": "espn-401915368",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Borussia Dortmund",
-          "awayTeam": "Internazionale",
-          "starNames": [
-            "Lautaro Martinez"
-          ],
-          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 26,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915366",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "PSV Eindhoven",
-          "awayTeam": "Atlético Madrid",
-          "starNames": [
-            "Julian Alvarez"
-          ],
-          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+",
-            "ESPN+"
-          ],
-          "score": 26,
-          "excitement": 1
-        },
-        {
           "id": "espn-401915493",
           "kickoffUtc": "2026-12-10T20:00Z",
           "competition": "UEFA Europa League",
@@ -1439,28 +1189,6 @@
       "label": "Next 6 Months",
       "description": "Top 10 highest-scoring tracked matches currently on public schedules.",
       "matches": [
-        {
-          "id": "espn-401915367",
-          "kickoffUtc": "2026-12-09T20:00Z",
-          "competition": "UEFA Champions League",
-          "homeTeam": "Arsenal",
-          "awayTeam": "Real Madrid",
-          "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior",
-            "Bukayo Saka"
-          ],
-          "whyWatch": "Arsenal and Real Madrid put Jude Bellingham, Kylian Mbappe, Vinicius Junior, Bukayo Saka in the same match.",
-          "watchUs": [
-            "Paramount+",
-            "NBC",
-            "Peacock",
-            "ESPN+"
-          ],
-          "score": 100,
-          "excitement": 5
-        },
         {
           "id": "espn-401878742",
           "kickoffUtc": "2026-12-12T17:30Z",
@@ -1639,6 +1367,24 @@
           ],
           "score": 100,
           "excitement": 5
+        },
+        {
+          "id": "espn-401878693",
+          "kickoffUtc": "2027-03-13T15:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Chelsea",
+          "awayTeam": "Arsenal",
+          "starNames": [
+            "Bukayo Saka",
+            "Cole Palmer"
+          ],
+          "whyWatch": "Chelsea and Arsenal put Bukayo Saka, Cole Palmer in the same match.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 73,
+          "excitement": 4
         }
       ]
     }
