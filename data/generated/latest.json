@@ -1,49 +1,15 @@
 {
-  "generatedAt": "2026-12-11T06:34:20.761Z",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-12T06:31:21.193Z",
+  "date": "2026-12-11",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
-  "matches": [
-    {
-      "id": "espn-401915493",
-      "kickoffUtc": "2026-12-10T20:00Z",
-      "competition": "UEFA Europa League",
-      "homeTeam": "AC Milan",
-      "awayTeam": "Sunderland",
-      "starNames": [
-        "Luka Modric"
-      ],
-      "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
-      "watchUs": [
-        "Paramount+"
-      ],
-      "score": 26,
-      "excitement": 1
-    }
-  ],
+  "matches": [],
   "sections": [
     {
       "id": "today",
       "label": "Today",
       "description": "Tracked matches on today’s slate.",
-      "matches": [
-        {
-          "id": "espn-401915493",
-          "kickoffUtc": "2026-12-10T20:00Z",
-          "competition": "UEFA Europa League",
-          "homeTeam": "AC Milan",
-          "awayTeam": "Sunderland",
-          "starNames": [
-            "Luka Modric"
-          ],
-          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 26,
-          "excitement": 1
-        }
-      ]
+      "matches": []
     },
     {
       "id": "week",
@@ -168,7 +134,7 @@
         },
         {
           "id": "espn-401900858",
-          "kickoffUtc": "2026-12-12T17:30Z",
+          "kickoffUtc": "2026-12-12T16:00Z",
           "competition": "Saudi Pro League",
           "homeTeam": "Al Nassr",
           "awayTeam": "Al Shabab",
@@ -260,22 +226,6 @@
             "beIN Sports"
           ],
           "score": 31,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915493",
-          "kickoffUtc": "2026-12-10T20:00Z",
-          "competition": "UEFA Europa League",
-          "homeTeam": "AC Milan",
-          "awayTeam": "Sunderland",
-          "starNames": [
-            "Luka Modric"
-          ],
-          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 26,
           "excitement": 1
         }
       ]
@@ -680,8 +630,25 @@
           "excitement": 3
         },
         {
+          "id": "espn-401884687",
+          "kickoffUtc": "2027-01-09T17:30Z",
+          "competition": "Bundesliga",
+          "homeTeam": "Borussia Mönchengladbach",
+          "awayTeam": "Bayern Munich",
+          "starNames": [
+            "Harry Kane",
+            "Jamal Musiala"
+          ],
+          "whyWatch": "Borussia Mönchengladbach vs Bayern Munich features Harry Kane, Jamal Musiala for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401900858",
-          "kickoffUtc": "2026-12-12T17:30Z",
+          "kickoffUtc": "2026-12-12T16:00Z",
           "competition": "Saudi Pro League",
           "homeTeam": "Al Nassr",
           "awayTeam": "Al Shabab",
@@ -1134,6 +1101,22 @@
           "excitement": 1
         },
         {
+          "id": "espn-401875089",
+          "kickoffUtc": "2027-01-09T17:00Z",
+          "competition": "Serie A",
+          "homeTeam": "AS Roma",
+          "awayTeam": "AC Milan",
+          "starNames": [
+            "Luka Modric"
+          ],
+          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
           "id": "espn-401876370",
           "kickoffUtc": "2026-12-12T16:15Z",
           "competition": "Ligue 1",
@@ -1164,22 +1147,6 @@
             "beIN Sports"
           ],
           "score": 31,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401915493",
-          "kickoffUtc": "2026-12-10T20:00Z",
-          "competition": "UEFA Europa League",
-          "homeTeam": "AC Milan",
-          "awayTeam": "Sunderland",
-          "starNames": [
-            "Luka Modric"
-          ],
-          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 26,
           "excitement": 1
         }
       ]
