@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:47:09.211Z",
+  "generatedAt": "2026-12-16T06:31:59.606Z",
   "date": "2026-12-15",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
@@ -46,8 +46,8 @@
           ],
           "whyWatch": "Manchester City vs Hull City features Erling Haaland, Rodri for World Cup fans.",
           "watchUs": [
-            "NBC",
-            "Peacock"
+            "Peacock",
+            "NBC"
           ],
           "score": 68,
           "excitement": 3
@@ -65,6 +65,7 @@
           "whyWatch": "Liverpool vs Tottenham Hotspur features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
             "NBC",
+            "Tele",
             "Peacock"
           ],
           "score": 68,
@@ -154,6 +155,7 @@
           "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "NBC",
+            "Tele",
             "Peacock"
           ],
           "score": 36,
@@ -170,6 +172,8 @@
           ],
           "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "USA Net",
+            "Universo",
             "NBC",
             "Peacock"
           ],
@@ -261,8 +265,8 @@
           ],
           "whyWatch": "Manchester City vs Hull City features Erling Haaland, Rodri for World Cup fans.",
           "watchUs": [
-            "NBC",
-            "Peacock"
+            "Peacock",
+            "NBC"
           ],
           "score": 68,
           "excitement": 3
@@ -280,6 +284,7 @@
           "whyWatch": "Liverpool vs Tottenham Hotspur features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
             "NBC",
+            "Tele",
             "Peacock"
           ],
           "score": 68,
@@ -450,6 +455,7 @@
           ],
           "whyWatch": "Real Madrid vs Getafe features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
           "watchUs": [
+            "ESPN Deportes",
             "ESPN+"
           ],
           "score": 68,
@@ -653,6 +659,7 @@
           "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "NBC",
+            "Tele",
             "Peacock"
           ],
           "score": 36,
@@ -669,6 +676,8 @@
           ],
           "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "USA Net",
+            "Universo",
             "NBC",
             "Peacock"
           ],
@@ -754,6 +763,7 @@
           ],
           "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "ESPN Deportes",
             "ESPN+"
           ],
           "score": 36,
