@@ -1,15 +1,45 @@
 {
-  "generatedAt": "2026-12-16T06:31:59.606Z",
-  "date": "2026-12-15",
+  "generatedAt": "2026-12-16T21:41:51.759Z",
+  "date": "2026-12-16",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
-  "matches": [],
+  "matches": [
+    {
+      "id": "espn-401900852",
+      "kickoffUtc": "2026-12-16T16:00Z",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Al Fayha",
+      "awayTeam": "Al Nassr",
+      "starNames": [
+        "Cristiano Ronaldo"
+      ],
+      "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+      "watchUs": [],
+      "score": 40,
+      "excitement": 2
+    }
+  ],
   "sections": [
     {
       "id": "today",
       "label": "Today",
       "description": "Tracked matches on today’s slate.",
-      "matches": []
+      "matches": [
+        {
+          "id": "espn-401900852",
+          "kickoffUtc": "2026-12-16T16:00Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Fayha",
+          "awayTeam": "Al Nassr",
+          "starNames": [
+            "Cristiano Ronaldo"
+          ],
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
+        }
+      ]
     },
     {
       "id": "week",
@@ -533,6 +563,24 @@
           "excitement": 3
         },
         {
+          "id": "espn-401882739",
+          "kickoffUtc": "2027-01-09T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Real Madrid",
+          "awayTeam": "Levante",
+          "starNames": [
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Vinicius Junior"
+          ],
+          "whyWatch": "Real Madrid vs Levante features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401882740",
           "kickoffUtc": "2027-01-10T20:00Z",
           "competition": "La Liga",
@@ -547,24 +595,6 @@
             "Pau Cubarsi"
           ],
           "whyWatch": "Osasuna vs Barcelona features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
-          "watchUs": [
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401882739",
-          "kickoffUtc": "2027-01-10T20:00Z",
-          "competition": "La Liga",
-          "homeTeam": "Real Madrid",
-          "awayTeam": "Levante",
-          "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior"
-          ],
-          "whyWatch": "Real Madrid vs Levante features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
           "watchUs": [
             "ESPN+"
           ],
@@ -839,7 +869,7 @@
         },
         {
           "id": "espn-401882744",
-          "kickoffUtc": "2027-01-10T20:00Z",
+          "kickoffUtc": "2027-01-09T13:00Z",
           "competition": "La Liga",
           "homeTeam": "Atlético Madrid",
           "awayTeam": "Racing Santander",
