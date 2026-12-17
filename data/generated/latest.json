@@ -1,45 +1,15 @@
 {
-  "generatedAt": "2026-12-16T21:41:51.759Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T18:24:24.301Z",
+  "date": "2026-12-17",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
-  "matches": [
-    {
-      "id": "espn-401900852",
-      "kickoffUtc": "2026-12-16T16:00Z",
-      "competition": "Saudi Pro League",
-      "homeTeam": "Al Fayha",
-      "awayTeam": "Al Nassr",
-      "starNames": [
-        "Cristiano Ronaldo"
-      ],
-      "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
-      "watchUs": [],
-      "score": 40,
-      "excitement": 2
-    }
-  ],
+  "matches": [],
   "sections": [
     {
       "id": "today",
       "label": "Today",
       "description": "Tracked matches on today’s slate.",
-      "matches": [
-        {
-          "id": "espn-401900852",
-          "kickoffUtc": "2026-12-16T16:00Z",
-          "competition": "Saudi Pro League",
-          "homeTeam": "Al Fayha",
-          "awayTeam": "Al Nassr",
-          "starNames": [
-            "Cristiano Ronaldo"
-          ],
-          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
-          "watchUs": [],
-          "score": 40,
-          "excitement": 2
-        }
-      ]
+      "matches": []
     },
     {
       "id": "week",
@@ -141,20 +111,6 @@
           ],
           "score": 68,
           "excitement": 3
-        },
-        {
-          "id": "espn-401900852",
-          "kickoffUtc": "2026-12-16T16:00Z",
-          "competition": "Saudi Pro League",
-          "homeTeam": "Al Fayha",
-          "awayTeam": "Al Nassr",
-          "starNames": [
-            "Cristiano Ronaldo"
-          ],
-          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
-          "watchUs": [],
-          "score": 40,
-          "excitement": 2
         },
         {
           "id": "espn-401882764",
@@ -619,20 +575,6 @@
           "excitement": 3
         },
         {
-          "id": "espn-401900852",
-          "kickoffUtc": "2026-12-16T16:00Z",
-          "competition": "Saudi Pro League",
-          "homeTeam": "Al Fayha",
-          "awayTeam": "Al Nassr",
-          "starNames": [
-            "Cristiano Ronaldo"
-          ],
-          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
-          "watchUs": [],
-          "score": 40,
-          "excitement": 2
-        },
-        {
           "id": "espn-401900840",
           "kickoffUtc": "2027-01-01T16:30Z",
           "competition": "Saudi Pro League",
@@ -652,6 +594,20 @@
           "competition": "Saudi Pro League",
           "homeTeam": "Al Fateh",
           "awayTeam": "Al Nassr",
+          "starNames": [
+            "Cristiano Ronaldo"
+          ],
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
+        },
+        {
+          "id": "espn-401900826",
+          "kickoffUtc": "2027-01-15T15:05Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Nassr",
+          "awayTeam": "Al Riyadh",
           "starNames": [
             "Cristiano Ronaldo"
           ],
@@ -1069,6 +1025,22 @@
             "Kevin De Bruyne"
           ],
           "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401875129",
+          "kickoffUtc": "2027-01-15T17:30Z",
+          "competition": "Serie A",
+          "homeTeam": "Parma",
+          "awayTeam": "Internazionale",
+          "starNames": [
+            "Lautaro Martinez"
+          ],
+          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "Paramount+"
           ],
