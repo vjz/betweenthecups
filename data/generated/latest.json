@@ -1,37 +1,78 @@
 {
-  "generatedAt": "2026-12-18T18:05:14.930Z",
-  "date": "2026-12-18",
+  "generatedAt": "2026-12-19T17:36:26.046Z",
+  "date": "2026-12-19",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [
     {
-      "id": "espn-401884700",
-      "kickoffUtc": "2026-12-18T19:30Z",
-      "competition": "Bundesliga",
-      "homeTeam": "Bayern Munich",
-      "awayTeam": "Werder Bremen",
+      "id": "espn-401879199",
+      "kickoffUtc": "2026-12-19T15:00Z",
+      "competition": "Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Hull City",
       "starNames": [
-        "Harry Kane",
-        "Jamal Musiala"
+        "Erling Haaland",
+        "Rodri"
       ],
-      "whyWatch": "Bayern Munich vs Werder Bremen features Harry Kane, Jamal Musiala for World Cup fans.",
+      "whyWatch": "Manchester City vs Hull City features Erling Haaland, Rodri for World Cup fans.",
       "watchUs": [
-        "Fandango",
+        "Peacock",
+        "NBC"
+      ],
+      "score": 68,
+      "excitement": 3
+    },
+    {
+      "id": "espn-401879200",
+      "kickoffUtc": "2026-12-19T17:30Z",
+      "competition": "Premier League",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Tottenham Hotspur",
+      "starNames": [
+        "Mohamed Salah",
+        "Florian Wirtz"
+      ],
+      "whyWatch": "Liverpool vs Tottenham Hotspur features Mohamed Salah, Florian Wirtz for World Cup fans.",
+      "watchUs": [
+        "NBC",
+        "Tele",
+        "Peacock"
+      ],
+      "score": 68,
+      "excitement": 3
+    },
+    {
+      "id": "espn-401882762",
+      "kickoffUtc": "2026-12-19T20:00Z",
+      "competition": "La Liga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Real Sociedad",
+      "starNames": [
+        "Lamine Yamal",
+        "Pedri",
+        "Raphinha",
+        "Robert Lewandowski",
+        "Ferran Torres",
+        "Pau Cubarsi"
+      ],
+      "whyWatch": "Barcelona vs Real Sociedad features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
+      "watchUs": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "score": 68,
       "excitement": 3
     },
     {
-      "id": "espn-401874996",
-      "kickoffUtc": "2026-12-18T19:45Z",
+      "id": "espn-401875044",
+      "kickoffUtc": "2026-12-19T17:00Z",
       "competition": "Serie A",
-      "homeTeam": "Lecce",
-      "awayTeam": "Internazionale",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Como",
       "starNames": [
-        "Lautaro Martinez"
+        "Luka Modric"
       ],
-      "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+      "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
       "watchUs": [
         "Paramount+"
       ],
@@ -46,33 +87,74 @@
       "description": "Tracked matches on today’s slate.",
       "matches": [
         {
-          "id": "espn-401884700",
-          "kickoffUtc": "2026-12-18T19:30Z",
-          "competition": "Bundesliga",
-          "homeTeam": "Bayern Munich",
-          "awayTeam": "Werder Bremen",
+          "id": "espn-401879199",
+          "kickoffUtc": "2026-12-19T15:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Manchester City",
+          "awayTeam": "Hull City",
           "starNames": [
-            "Harry Kane",
-            "Jamal Musiala"
+            "Erling Haaland",
+            "Rodri"
           ],
-          "whyWatch": "Bayern Munich vs Werder Bremen features Harry Kane, Jamal Musiala for World Cup fans.",
+          "whyWatch": "Manchester City vs Hull City features Erling Haaland, Rodri for World Cup fans.",
           "watchUs": [
-            "Fandango",
+            "Peacock",
+            "NBC"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401879200",
+          "kickoffUtc": "2026-12-19T17:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Liverpool",
+          "awayTeam": "Tottenham Hotspur",
+          "starNames": [
+            "Mohamed Salah",
+            "Florian Wirtz"
+          ],
+          "whyWatch": "Liverpool vs Tottenham Hotspur features Mohamed Salah, Florian Wirtz for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Tele",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401882762",
+          "kickoffUtc": "2026-12-19T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Barcelona",
+          "awayTeam": "Real Sociedad",
+          "starNames": [
+            "Lamine Yamal",
+            "Pedri",
+            "Raphinha",
+            "Robert Lewandowski",
+            "Ferran Torres",
+            "Pau Cubarsi"
+          ],
+          "whyWatch": "Barcelona vs Real Sociedad features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
+          "watchUs": [
+            "ESPN Deportes",
             "ESPN+"
           ],
           "score": 68,
           "excitement": 3
         },
         {
-          "id": "espn-401874996",
-          "kickoffUtc": "2026-12-18T19:45Z",
+          "id": "espn-401875044",
+          "kickoffUtc": "2026-12-19T17:00Z",
           "competition": "Serie A",
-          "homeTeam": "Lecce",
-          "awayTeam": "Internazionale",
+          "homeTeam": "AC Milan",
+          "awayTeam": "Como",
           "starNames": [
-            "Lautaro Martinez"
+            "Luka Modric"
           ],
-          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "Paramount+"
           ],
@@ -86,24 +168,6 @@
       "label": "This Week",
       "description": "Best tracked matches over the next seven days.",
       "matches": [
-        {
-          "id": "espn-401884700",
-          "kickoffUtc": "2026-12-18T19:30Z",
-          "competition": "Bundesliga",
-          "homeTeam": "Bayern Munich",
-          "awayTeam": "Werder Bremen",
-          "starNames": [
-            "Harry Kane",
-            "Jamal Musiala"
-          ],
-          "whyWatch": "Bayern Munich vs Werder Bremen features Harry Kane, Jamal Musiala for World Cup fans.",
-          "watchUs": [
-            "Fandango",
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
         {
           "id": "espn-401879199",
           "kickoffUtc": "2026-12-19T15:00Z",
@@ -237,22 +301,6 @@
           "excitement": 1
         },
         {
-          "id": "espn-401874996",
-          "kickoffUtc": "2026-12-18T19:45Z",
-          "competition": "Serie A",
-          "homeTeam": "Lecce",
-          "awayTeam": "Internazionale",
-          "starNames": [
-            "Lautaro Martinez"
-          ],
-          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 33,
-          "excitement": 1
-        },
-        {
           "id": "espn-401875044",
           "kickoffUtc": "2026-12-19T17:00Z",
           "competition": "Serie A",
@@ -291,24 +339,6 @@
       "label": "This Month",
       "description": "Tracked matches over the next 30 days.",
       "matches": [
-        {
-          "id": "espn-401884700",
-          "kickoffUtc": "2026-12-18T19:30Z",
-          "competition": "Bundesliga",
-          "homeTeam": "Bayern Munich",
-          "awayTeam": "Werder Bremen",
-          "starNames": [
-            "Harry Kane",
-            "Jamal Musiala"
-          ],
-          "whyWatch": "Bayern Munich vs Werder Bremen features Harry Kane, Jamal Musiala for World Cup fans.",
-          "watchUs": [
-            "Fandango",
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
         {
           "id": "espn-401879199",
           "kickoffUtc": "2026-12-19T15:00Z",
@@ -698,6 +728,45 @@
           "excitement": 3
         },
         {
+          "id": "espn-401882733",
+          "kickoffUtc": "2027-01-17T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Barcelona",
+          "awayTeam": "Elche",
+          "starNames": [
+            "Lamine Yamal",
+            "Pedri",
+            "Raphinha",
+            "Robert Lewandowski",
+            "Ferran Torres",
+            "Pau Cubarsi"
+          ],
+          "whyWatch": "Barcelona vs Elche features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401882730",
+          "kickoffUtc": "2027-01-17T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Málaga",
+          "awayTeam": "Real Madrid",
+          "starNames": [
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Vinicius Junior"
+          ],
+          "whyWatch": "Málaga vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401900840",
           "kickoffUtc": "2027-01-01T16:30Z",
           "competition": "Saudi Pro League",
@@ -997,19 +1066,19 @@
           "excitement": 1
         },
         {
-          "id": "espn-401874996",
-          "kickoffUtc": "2026-12-18T19:45Z",
-          "competition": "Serie A",
-          "homeTeam": "Lecce",
-          "awayTeam": "Internazionale",
+          "id": "espn-401882736",
+          "kickoffUtc": "2027-01-17T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Atlético Madrid",
+          "awayTeam": "Real Sociedad",
           "starNames": [
-            "Lautaro Martinez"
+            "Julian Alvarez"
           ],
-          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "Paramount+"
+            "ESPN+"
           ],
-          "score": 33,
+          "score": 36,
           "excitement": 1
         },
         {
@@ -1214,6 +1283,22 @@
             "Kevin De Bruyne"
           ],
           "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401875010",
+          "kickoffUtc": "2027-01-17T17:00Z",
+          "competition": "Serie A",
+          "homeTeam": "AC Milan",
+          "awayTeam": "Torino",
+          "starNames": [
+            "Luka Modric"
+          ],
+          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "Paramount+"
           ],
