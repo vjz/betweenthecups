@@ -1,61 +1,21 @@
 {
-  "generatedAt": "2026-12-19T17:36:26.046Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T17:43:50.434Z",
+  "date": "2026-12-20",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [
     {
-      "id": "espn-401879199",
-      "kickoffUtc": "2026-12-19T15:00Z",
-      "competition": "Premier League",
-      "homeTeam": "Manchester City",
-      "awayTeam": "Hull City",
-      "starNames": [
-        "Erling Haaland",
-        "Rodri"
-      ],
-      "whyWatch": "Manchester City vs Hull City features Erling Haaland, Rodri for World Cup fans.",
-      "watchUs": [
-        "Peacock",
-        "NBC"
-      ],
-      "score": 68,
-      "excitement": 3
-    },
-    {
-      "id": "espn-401879200",
-      "kickoffUtc": "2026-12-19T17:30Z",
-      "competition": "Premier League",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Tottenham Hotspur",
-      "starNames": [
-        "Mohamed Salah",
-        "Florian Wirtz"
-      ],
-      "whyWatch": "Liverpool vs Tottenham Hotspur features Mohamed Salah, Florian Wirtz for World Cup fans.",
-      "watchUs": [
-        "NBC",
-        "Tele",
-        "Peacock"
-      ],
-      "score": 68,
-      "excitement": 3
-    },
-    {
-      "id": "espn-401882762",
-      "kickoffUtc": "2026-12-19T20:00Z",
+      "id": "espn-401882763",
+      "kickoffUtc": "2026-12-20T20:00Z",
       "competition": "La Liga",
-      "homeTeam": "Barcelona",
-      "awayTeam": "Real Sociedad",
+      "homeTeam": "Deportivo",
+      "awayTeam": "Real Madrid",
       "starNames": [
-        "Lamine Yamal",
-        "Pedri",
-        "Raphinha",
-        "Robert Lewandowski",
-        "Ferran Torres",
-        "Pau Cubarsi"
+        "Jude Bellingham",
+        "Kylian Mbappe",
+        "Vinicius Junior"
       ],
-      "whyWatch": "Barcelona vs Real Sociedad features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
+      "whyWatch": "Deportivo vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
       "watchUs": [
         "ESPN Deportes",
         "ESPN+"
@@ -64,15 +24,50 @@
       "excitement": 3
     },
     {
-      "id": "espn-401875044",
-      "kickoffUtc": "2026-12-19T17:00Z",
-      "competition": "Serie A",
-      "homeTeam": "AC Milan",
-      "awayTeam": "Como",
+      "id": "espn-401882764",
+      "kickoffUtc": "2026-12-20T15:15Z",
+      "competition": "La Liga",
+      "homeTeam": "Celta Vigo",
+      "awayTeam": "Atlético Madrid",
       "starNames": [
-        "Luka Modric"
+        "Julian Alvarez"
       ],
-      "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
+      "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
+      "watchUs": [
+        "ESPN Deportes",
+        "ESPN+"
+      ],
+      "score": 36,
+      "excitement": 1
+    },
+    {
+      "id": "espn-401879204",
+      "kickoffUtc": "2026-12-20T16:30Z",
+      "competition": "Premier League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Manchester United",
+      "starNames": [
+        "Bukayo Saka"
+      ],
+      "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+      "watchUs": [
+        "NBC",
+        "Tele",
+        "Peacock"
+      ],
+      "score": 36,
+      "excitement": 1
+    },
+    {
+      "id": "espn-401874777",
+      "kickoffUtc": "2026-12-20T19:45Z",
+      "competition": "Serie A",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Napoli",
+      "starNames": [
+        "Kevin De Bruyne"
+      ],
+      "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
       "watchUs": [
         "Paramount+"
       ],
@@ -86,147 +81,6 @@
       "label": "Today",
       "description": "Tracked matches on today’s slate.",
       "matches": [
-        {
-          "id": "espn-401879199",
-          "kickoffUtc": "2026-12-19T15:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Manchester City",
-          "awayTeam": "Hull City",
-          "starNames": [
-            "Erling Haaland",
-            "Rodri"
-          ],
-          "whyWatch": "Manchester City vs Hull City features Erling Haaland, Rodri for World Cup fans.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401879200",
-          "kickoffUtc": "2026-12-19T17:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Liverpool",
-          "awayTeam": "Tottenham Hotspur",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Liverpool vs Tottenham Hotspur features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "NBC",
-            "Tele",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401882762",
-          "kickoffUtc": "2026-12-19T20:00Z",
-          "competition": "La Liga",
-          "homeTeam": "Barcelona",
-          "awayTeam": "Real Sociedad",
-          "starNames": [
-            "Lamine Yamal",
-            "Pedri",
-            "Raphinha",
-            "Robert Lewandowski",
-            "Ferran Torres",
-            "Pau Cubarsi"
-          ],
-          "whyWatch": "Barcelona vs Real Sociedad features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
-          "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401875044",
-          "kickoffUtc": "2026-12-19T17:00Z",
-          "competition": "Serie A",
-          "homeTeam": "AC Milan",
-          "awayTeam": "Como",
-          "starNames": [
-            "Luka Modric"
-          ],
-          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 33,
-          "excitement": 1
-        }
-      ]
-    },
-    {
-      "id": "week",
-      "label": "This Week",
-      "description": "Best tracked matches over the next seven days.",
-      "matches": [
-        {
-          "id": "espn-401879199",
-          "kickoffUtc": "2026-12-19T15:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Manchester City",
-          "awayTeam": "Hull City",
-          "starNames": [
-            "Erling Haaland",
-            "Rodri"
-          ],
-          "whyWatch": "Manchester City vs Hull City features Erling Haaland, Rodri for World Cup fans.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401879200",
-          "kickoffUtc": "2026-12-19T17:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Liverpool",
-          "awayTeam": "Tottenham Hotspur",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Liverpool vs Tottenham Hotspur features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "NBC",
-            "Tele",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401882762",
-          "kickoffUtc": "2026-12-19T20:00Z",
-          "competition": "La Liga",
-          "homeTeam": "Barcelona",
-          "awayTeam": "Real Sociedad",
-          "starNames": [
-            "Lamine Yamal",
-            "Pedri",
-            "Raphinha",
-            "Robert Lewandowski",
-            "Ferran Torres",
-            "Pau Cubarsi"
-          ],
-          "whyWatch": "Barcelona vs Real Sociedad features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
-          "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
         {
           "id": "espn-401882763",
           "kickoffUtc": "2026-12-20T20:00Z",
@@ -242,6 +96,119 @@
           "watchUs": [
             "ESPN Deportes",
             "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401882764",
+          "kickoffUtc": "2026-12-20T15:15Z",
+          "competition": "La Liga",
+          "homeTeam": "Celta Vigo",
+          "awayTeam": "Atlético Madrid",
+          "starNames": [
+            "Julian Alvarez"
+          ],
+          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401879204",
+          "kickoffUtc": "2026-12-20T16:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Arsenal",
+          "awayTeam": "Manchester United",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Tele",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401874777",
+          "kickoffUtc": "2026-12-20T19:45Z",
+          "competition": "Serie A",
+          "homeTeam": "Atalanta",
+          "awayTeam": "Napoli",
+          "starNames": [
+            "Kevin De Bruyne"
+          ],
+          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "label": "This Week",
+      "description": "Best tracked matches over the next seven days.",
+      "matches": [
+        {
+          "id": "espn-401882763",
+          "kickoffUtc": "2026-12-20T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Deportivo",
+          "awayTeam": "Real Madrid",
+          "starNames": [
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Vinicius Junior"
+          ],
+          "whyWatch": "Deportivo vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+          "watchUs": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401878733",
+          "kickoffUtc": "2026-12-26T17:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Hull City",
+          "awayTeam": "Liverpool",
+          "starNames": [
+            "Mohamed Salah",
+            "Florian Wirtz"
+          ],
+          "whyWatch": "Hull City vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401878732",
+          "kickoffUtc": "2026-12-26T20:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Newcastle United",
+          "awayTeam": "Manchester City",
+          "starNames": [
+            "Erling Haaland",
+            "Rodri"
+          ],
+          "whyWatch": "Newcastle United vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
           ],
           "score": 68,
           "excitement": 3
@@ -301,22 +268,6 @@
           "excitement": 1
         },
         {
-          "id": "espn-401875044",
-          "kickoffUtc": "2026-12-19T17:00Z",
-          "competition": "Serie A",
-          "homeTeam": "AC Milan",
-          "awayTeam": "Como",
-          "starNames": [
-            "Luka Modric"
-          ],
-          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 33,
-          "excitement": 1
-        },
-        {
           "id": "espn-401874777",
           "kickoffUtc": "2026-12-20T19:45Z",
           "competition": "Serie A",
@@ -339,65 +290,6 @@
       "label": "This Month",
       "description": "Tracked matches over the next 30 days.",
       "matches": [
-        {
-          "id": "espn-401879199",
-          "kickoffUtc": "2026-12-19T15:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Manchester City",
-          "awayTeam": "Hull City",
-          "starNames": [
-            "Erling Haaland",
-            "Rodri"
-          ],
-          "whyWatch": "Manchester City vs Hull City features Erling Haaland, Rodri for World Cup fans.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401879200",
-          "kickoffUtc": "2026-12-19T17:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Liverpool",
-          "awayTeam": "Tottenham Hotspur",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Liverpool vs Tottenham Hotspur features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "NBC",
-            "Tele",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401882762",
-          "kickoffUtc": "2026-12-19T20:00Z",
-          "competition": "La Liga",
-          "homeTeam": "Barcelona",
-          "awayTeam": "Real Sociedad",
-          "starNames": [
-            "Lamine Yamal",
-            "Pedri",
-            "Raphinha",
-            "Robert Lewandowski",
-            "Ferran Torres",
-            "Pau Cubarsi"
-          ],
-          "whyWatch": "Barcelona vs Real Sociedad features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
-          "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
         {
           "id": "espn-401882763",
           "kickoffUtc": "2026-12-20T20:00Z",
@@ -1079,22 +971,6 @@
             "ESPN+"
           ],
           "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401875044",
-          "kickoffUtc": "2026-12-19T17:00Z",
-          "competition": "Serie A",
-          "homeTeam": "AC Milan",
-          "awayTeam": "Como",
-          "starNames": [
-            "Luka Modric"
-          ],
-          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 33,
           "excitement": 1
         },
         {
