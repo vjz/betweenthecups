@@ -1,77 +1,26 @@
 {
-  "generatedAt": "2026-12-20T17:43:50.434Z",
-  "date": "2026-12-20",
+  "generatedAt": "2026-12-21T21:39:15.592Z",
+  "date": "2026-12-21",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [
     {
-      "id": "espn-401882763",
-      "kickoffUtc": "2026-12-20T20:00Z",
-      "competition": "La Liga",
-      "homeTeam": "Deportivo",
-      "awayTeam": "Real Madrid",
-      "starNames": [
-        "Jude Bellingham",
-        "Kylian Mbappe",
-        "Vinicius Junior"
-      ],
-      "whyWatch": "Deportivo vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
-      "watchUs": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "score": 68,
-      "excitement": 3
-    },
-    {
-      "id": "espn-401882764",
-      "kickoffUtc": "2026-12-20T15:15Z",
-      "competition": "La Liga",
-      "homeTeam": "Celta Vigo",
-      "awayTeam": "Atlético Madrid",
-      "starNames": [
-        "Julian Alvarez"
-      ],
-      "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
-      "watchUs": [
-        "ESPN Deportes",
-        "ESPN+"
-      ],
-      "score": 36,
-      "excitement": 1
-    },
-    {
-      "id": "espn-401879204",
-      "kickoffUtc": "2026-12-20T16:30Z",
+      "id": "espn-401879202",
+      "kickoffUtc": "2026-12-21T20:00Z",
       "competition": "Premier League",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Manchester United",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
       "starNames": [
-        "Bukayo Saka"
+        "Cole Palmer"
       ],
-      "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+      "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
       "watchUs": [
+        "USA Net",
+        "Universo",
         "NBC",
-        "Tele",
         "Peacock"
       ],
       "score": 36,
-      "excitement": 1
-    },
-    {
-      "id": "espn-401874777",
-      "kickoffUtc": "2026-12-20T19:45Z",
-      "competition": "Serie A",
-      "homeTeam": "Atalanta",
-      "awayTeam": "Napoli",
-      "starNames": [
-        "Kevin De Bruyne"
-      ],
-      "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
-      "watchUs": [
-        "Paramount+"
-      ],
-      "score": 33,
       "excitement": 1
     }
   ],
@@ -82,73 +31,22 @@
       "description": "Tracked matches on today’s slate.",
       "matches": [
         {
-          "id": "espn-401882763",
-          "kickoffUtc": "2026-12-20T20:00Z",
-          "competition": "La Liga",
-          "homeTeam": "Deportivo",
-          "awayTeam": "Real Madrid",
-          "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior"
-          ],
-          "whyWatch": "Deportivo vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
-          "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401882764",
-          "kickoffUtc": "2026-12-20T15:15Z",
-          "competition": "La Liga",
-          "homeTeam": "Celta Vigo",
-          "awayTeam": "Atlético Madrid",
-          "starNames": [
-            "Julian Alvarez"
-          ],
-          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401879204",
-          "kickoffUtc": "2026-12-20T16:30Z",
+          "id": "espn-401879202",
+          "kickoffUtc": "2026-12-21T20:00Z",
           "competition": "Premier League",
-          "homeTeam": "Arsenal",
-          "awayTeam": "Manchester United",
+          "homeTeam": "Chelsea",
+          "awayTeam": "Aston Villa",
           "starNames": [
-            "Bukayo Saka"
+            "Cole Palmer"
           ],
-          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "USA Net",
+            "Universo",
             "NBC",
-            "Tele",
             "Peacock"
           ],
           "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401874777",
-          "kickoffUtc": "2026-12-20T19:45Z",
-          "competition": "Serie A",
-          "homeTeam": "Atalanta",
-          "awayTeam": "Napoli",
-          "starNames": [
-            "Kevin De Bruyne"
-          ],
-          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 33,
           "excitement": 1
         }
       ]
@@ -158,25 +56,6 @@
       "label": "This Week",
       "description": "Best tracked matches over the next seven days.",
       "matches": [
-        {
-          "id": "espn-401882763",
-          "kickoffUtc": "2026-12-20T20:00Z",
-          "competition": "La Liga",
-          "homeTeam": "Deportivo",
-          "awayTeam": "Real Madrid",
-          "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior"
-          ],
-          "whyWatch": "Deportivo vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
-          "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
         {
           "id": "espn-401878733",
           "kickoffUtc": "2026-12-26T17:30Z",
@@ -214,41 +93,6 @@
           "excitement": 3
         },
         {
-          "id": "espn-401882764",
-          "kickoffUtc": "2026-12-20T15:15Z",
-          "competition": "La Liga",
-          "homeTeam": "Celta Vigo",
-          "awayTeam": "Atlético Madrid",
-          "starNames": [
-            "Julian Alvarez"
-          ],
-          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401879204",
-          "kickoffUtc": "2026-12-20T16:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Arsenal",
-          "awayTeam": "Manchester United",
-          "starNames": [
-            "Bukayo Saka"
-          ],
-          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "NBC",
-            "Tele",
-            "Peacock"
-          ],
-          "score": 36,
-          "excitement": 1
-        },
-        {
           "id": "espn-401879202",
           "kickoffUtc": "2026-12-21T20:00Z",
           "competition": "Premier League",
@@ -268,19 +112,37 @@
           "excitement": 1
         },
         {
-          "id": "espn-401874777",
-          "kickoffUtc": "2026-12-20T19:45Z",
-          "competition": "Serie A",
-          "homeTeam": "Atalanta",
-          "awayTeam": "Napoli",
+          "id": "espn-401878736",
+          "kickoffUtc": "2026-12-27T14:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Coventry City",
+          "awayTeam": "Chelsea",
           "starNames": [
-            "Kevin De Bruyne"
+            "Cole Palmer"
           ],
-          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "Paramount+"
+            "NBC",
+            "Peacock"
           ],
-          "score": 33,
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401878735",
+          "kickoffUtc": "2026-12-27T19:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Crystal Palace",
+          "awayTeam": "Arsenal",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
           "excitement": 1
         }
       ]
@@ -291,23 +153,24 @@
       "description": "Tracked matches over the next 30 days.",
       "matches": [
         {
-          "id": "espn-401882763",
-          "kickoffUtc": "2026-12-20T20:00Z",
-          "competition": "La Liga",
-          "homeTeam": "Deportivo",
-          "awayTeam": "Real Madrid",
+          "id": "espn-401915360",
+          "kickoffUtc": "2027-01-19T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Internazionale",
+          "awayTeam": "Liverpool",
           "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior"
+            "Mohamed Salah",
+            "Florian Wirtz",
+            "Lautaro Martinez"
           ],
-          "whyWatch": "Deportivo vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+          "whyWatch": "Internazionale and Liverpool put Mohamed Salah, Florian Wirtz, Lautaro Martinez in the same match.",
           "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
+            "Paramount+",
+            "NBC",
+            "Peacock"
           ],
-          "score": 68,
-          "excitement": 3
+          "score": 100,
+          "excitement": 5
         },
         {
           "id": "espn-401878733",
@@ -659,6 +522,25 @@
           "excitement": 3
         },
         {
+          "id": "espn-401915280",
+          "kickoffUtc": "2027-01-19T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Real Madrid",
+          "awayTeam": "LASK Linz",
+          "starNames": [
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Vinicius Junior"
+          ],
+          "whyWatch": "Real Madrid vs LASK Linz features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401900840",
           "kickoffUtc": "2027-01-01T16:30Z",
           "competition": "Saudi Pro League",
@@ -699,41 +581,6 @@
           "watchUs": [],
           "score": 40,
           "excitement": 2
-        },
-        {
-          "id": "espn-401882764",
-          "kickoffUtc": "2026-12-20T15:15Z",
-          "competition": "La Liga",
-          "homeTeam": "Celta Vigo",
-          "awayTeam": "Atlético Madrid",
-          "starNames": [
-            "Julian Alvarez"
-          ],
-          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401879204",
-          "kickoffUtc": "2026-12-20T16:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Arsenal",
-          "awayTeam": "Manchester United",
-          "starNames": [
-            "Bukayo Saka"
-          ],
-          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "NBC",
-            "Tele",
-            "Peacock"
-          ],
-          "score": 36,
-          "excitement": 1
         },
         {
           "id": "espn-401879202",
@@ -918,6 +765,7 @@
           ],
           "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "ESPN Deportes",
             "ESPN+"
           ],
           "score": 36,
@@ -971,22 +819,6 @@
             "ESPN+"
           ],
           "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401874777",
-          "kickoffUtc": "2026-12-20T19:45Z",
-          "competition": "Serie A",
-          "homeTeam": "Atalanta",
-          "awayTeam": "Napoli",
-          "starNames": [
-            "Kevin De Bruyne"
-          ],
-          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Paramount+"
-          ],
-          "score": 33,
           "excitement": 1
         },
         {
@@ -1211,6 +1043,23 @@
             "beIN Sports"
           ],
           "score": 31,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915364",
+          "kickoffUtc": "2027-01-19T17:45Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Bodo/Glimt",
+          "awayTeam": "Atlético Madrid",
+          "starNames": [
+            "Julian Alvarez"
+          ],
+          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+",
+            "ESPN+"
+          ],
+          "score": 26,
           "excitement": 1
         }
       ]
