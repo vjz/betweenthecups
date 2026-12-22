@@ -1,55 +1,15 @@
 {
-  "generatedAt": "2026-12-21T21:39:15.592Z",
-  "date": "2026-12-21",
+  "generatedAt": "2026-12-22T19:54:12.069Z",
+  "date": "2026-12-22",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
-  "matches": [
-    {
-      "id": "espn-401879202",
-      "kickoffUtc": "2026-12-21T20:00Z",
-      "competition": "Premier League",
-      "homeTeam": "Chelsea",
-      "awayTeam": "Aston Villa",
-      "starNames": [
-        "Cole Palmer"
-      ],
-      "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-      "watchUs": [
-        "USA Net",
-        "Universo",
-        "NBC",
-        "Peacock"
-      ],
-      "score": 36,
-      "excitement": 1
-    }
-  ],
+  "matches": [],
   "sections": [
     {
       "id": "today",
       "label": "Today",
       "description": "Tracked matches on today’s slate.",
-      "matches": [
-        {
-          "id": "espn-401879202",
-          "kickoffUtc": "2026-12-21T20:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Chelsea",
-          "awayTeam": "Aston Villa",
-          "starNames": [
-            "Cole Palmer"
-          ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 36,
-          "excitement": 1
-        }
-      ]
+      "matches": []
     },
     {
       "id": "week",
@@ -91,25 +51,6 @@
           ],
           "score": 68,
           "excitement": 3
-        },
-        {
-          "id": "espn-401879202",
-          "kickoffUtc": "2026-12-21T20:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Chelsea",
-          "awayTeam": "Aston Villa",
-          "starNames": [
-            "Cole Palmer"
-          ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 36,
-          "excitement": 1
         },
         {
           "id": "espn-401878736",
@@ -541,6 +482,65 @@
           "excitement": 3
         },
         {
+          "id": "espn-401915356",
+          "kickoffUtc": "2027-01-20T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Sporting CP",
+          "awayTeam": "Barcelona",
+          "starNames": [
+            "Lamine Yamal",
+            "Pedri",
+            "Raphinha",
+            "Robert Lewandowski",
+            "Ferran Torres",
+            "Pau Cubarsi"
+          ],
+          "whyWatch": "Sporting CP vs Barcelona features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401915274",
+          "kickoffUtc": "2027-01-20T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Lens",
+          "awayTeam": "Manchester City",
+          "starNames": [
+            "Erling Haaland",
+            "Rodri"
+          ],
+          "whyWatch": "Lens vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "NBC",
+            "Peacock"
+          ],
+          "score": 63,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401915357",
+          "kickoffUtc": "2027-01-20T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Manchester United",
+          "awayTeam": "Bayern Munich",
+          "starNames": [
+            "Harry Kane",
+            "Jamal Musiala"
+          ],
+          "whyWatch": "Manchester United vs Bayern Munich features Harry Kane, Jamal Musiala for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "ESPN+"
+          ],
+          "score": 63,
+          "excitement": 3
+        },
+        {
           "id": "espn-401900840",
           "kickoffUtc": "2027-01-01T16:30Z",
           "competition": "Saudi Pro League",
@@ -581,25 +581,6 @@
           "watchUs": [],
           "score": 40,
           "excitement": 2
-        },
-        {
-          "id": "espn-401879202",
-          "kickoffUtc": "2026-12-21T20:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Chelsea",
-          "awayTeam": "Aston Villa",
-          "starNames": [
-            "Cole Palmer"
-          ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 36,
-          "excitement": 1
         },
         {
           "id": "espn-401878736",
@@ -1061,6 +1042,57 @@
           ],
           "score": 26,
           "excitement": 1
+        },
+        {
+          "id": "espn-401915358",
+          "kickoffUtc": "2027-01-20T17:45Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Sabah FK",
+          "awayTeam": "Napoli",
+          "starNames": [
+            "Kevin De Bruyne"
+          ],
+          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 26,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915273",
+          "kickoffUtc": "2027-01-20T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Como",
+          "awayTeam": "Paris Saint-Germain",
+          "starNames": [
+            "Ousmane Dembele"
+          ],
+          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+",
+            "beIN Sports"
+          ],
+          "score": 26,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915275",
+          "kickoffUtc": "2027-01-20T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Real Betis",
+          "awayTeam": "Arsenal",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+",
+            "NBC",
+            "Peacock"
+          ],
+          "score": 26,
+          "excitement": 1
         }
       ]
     },
@@ -1110,7 +1142,7 @@
         },
         {
           "id": "espn-401878712",
-          "kickoffUtc": "2027-02-06T15:00Z",
+          "kickoffUtc": "2027-02-07T16:30Z",
           "competition": "Premier League",
           "homeTeam": "Arsenal",
           "awayTeam": "Liverpool",
