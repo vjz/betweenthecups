@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T19:34:40.532Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-24T19:30:21.106Z",
+  "date": "2026-12-24",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [],
@@ -77,6 +77,24 @@
           "excitement": 3
         },
         {
+          "id": "espn-401879194",
+          "kickoffUtc": "2026-12-30T20:15Z",
+          "competition": "Premier League",
+          "homeTeam": "Aston Villa",
+          "awayTeam": "Liverpool",
+          "starNames": [
+            "Mohamed Salah",
+            "Florian Wirtz"
+          ],
+          "whyWatch": "Aston Villa vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401878736",
           "kickoffUtc": "2026-12-27T14:00Z",
           "competition": "Premier League",
@@ -108,6 +126,40 @@
           "watchUs": [
             "NBC",
             "Tele",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401879191",
+          "kickoffUtc": "2026-12-30T19:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Fulham",
+          "awayTeam": "Arsenal",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401879189",
+          "kickoffUtc": "2026-12-30T20:15Z",
+          "competition": "Premier League",
+          "homeTeam": "Ipswich Town",
+          "awayTeam": "Chelsea",
+          "starNames": [
+            "Cole Palmer"
+          ],
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
             "Peacock"
           ],
           "score": 36,
