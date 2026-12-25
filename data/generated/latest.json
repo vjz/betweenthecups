@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T19:30:21.106Z",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T19:17:57.078Z",
+  "date": "2026-12-25",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [],
@@ -589,6 +589,41 @@
           "excitement": 3
         },
         {
+          "id": "espn-401884664",
+          "kickoffUtc": "2027-01-23T14:30Z",
+          "competition": "Bundesliga",
+          "homeTeam": "VfB Stuttgart",
+          "awayTeam": "Bayern Munich",
+          "starNames": [
+            "Harry Kane",
+            "Jamal Musiala"
+          ],
+          "whyWatch": "VfB Stuttgart vs Bayern Munich features Harry Kane, Jamal Musiala for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401879164",
+          "kickoffUtc": "2027-01-23T20:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Brighton & Hove Albion",
+          "awayTeam": "Manchester City",
+          "starNames": [
+            "Erling Haaland",
+            "Rodri"
+          ],
+          "whyWatch": "Brighton & Hove Albion vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401915274",
           "kickoffUtc": "2027-01-20T20:00Z",
           "competition": "UEFA Champions League",
@@ -905,6 +940,23 @@
           "excitement": 1
         },
         {
+          "id": "espn-401878720",
+          "kickoffUtc": "2027-01-23T17:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Arsenal",
+          "awayTeam": "Newcastle United",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
           "id": "espn-401874986",
           "kickoffUtc": "2027-01-02T19:45Z",
           "competition": "Serie A",
@@ -1097,6 +1149,22 @@
           "excitement": 1
         },
         {
+          "id": "espn-401874856",
+          "kickoffUtc": "2027-01-23T17:00Z",
+          "competition": "Serie A",
+          "homeTeam": "Internazionale",
+          "awayTeam": "Venezia",
+          "starNames": [
+            "Lautaro Martinez"
+          ],
+          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
           "id": "espn-401876359",
           "kickoffUtc": "2027-01-03T19:45Z",
           "competition": "Ligue 1",
@@ -1118,6 +1186,22 @@
           "competition": "Ligue 1",
           "homeTeam": "Angers",
           "awayTeam": "Paris Saint-Germain",
+          "starNames": [
+            "Ousmane Dembele"
+          ],
+          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "beIN Sports"
+          ],
+          "score": 31,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401876344",
+          "kickoffUtc": "2027-01-23T19:45Z",
+          "competition": "Ligue 1",
+          "homeTeam": "Paris Saint-Germain",
+          "awayTeam": "AJ Auxerre",
           "starNames": [
             "Ousmane Dembele"
           ],
