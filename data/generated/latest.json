@@ -1,48 +1,45 @@
 {
-  "generatedAt": "2026-12-26T18:03:19.318Z",
-  "date": "2026-12-26",
+  "generatedAt": "2026-12-27T18:27:45.280Z",
+  "date": "2026-12-27",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [
     {
-      "id": "espn-401878733",
-      "kickoffUtc": "2026-12-26T17:30Z",
+      "id": "espn-401878736",
+      "kickoffUtc": "2026-12-27T14:00Z",
       "competition": "Premier League",
-      "homeTeam": "Hull City",
-      "awayTeam": "Liverpool",
+      "homeTeam": "Coventry City",
+      "awayTeam": "Chelsea",
       "starNames": [
-        "Mohamed Salah",
-        "Florian Wirtz"
+        "Cole Palmer"
       ],
-      "whyWatch": "Hull City vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
+      "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
       "watchUs": [
-        "NBC",
-        "Universo",
+        "USA Net",
         "Tele",
+        "NBC",
         "Peacock"
       ],
-      "score": 68,
-      "excitement": 3
+      "score": 36,
+      "excitement": 1
     },
     {
-      "id": "espn-401878732",
-      "kickoffUtc": "2026-12-26T20:00Z",
+      "id": "espn-401878735",
+      "kickoffUtc": "2026-12-27T19:00Z",
       "competition": "Premier League",
-      "homeTeam": "Newcastle United",
-      "awayTeam": "Manchester City",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Arsenal",
       "starNames": [
-        "Erling Haaland",
-        "Rodri"
+        "Bukayo Saka"
       ],
-      "whyWatch": "Newcastle United vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+      "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
       "watchUs": [
         "NBC",
         "Tele",
-        "Universo",
         "Peacock"
       ],
-      "score": 68,
-      "excitement": 3
+      "score": 36,
+      "excitement": 1
     }
   ],
   "sections": [
@@ -52,44 +49,41 @@
       "description": "Tracked matches on today’s slate.",
       "matches": [
         {
-          "id": "espn-401878733",
-          "kickoffUtc": "2026-12-26T17:30Z",
+          "id": "espn-401878736",
+          "kickoffUtc": "2026-12-27T14:00Z",
           "competition": "Premier League",
-          "homeTeam": "Hull City",
-          "awayTeam": "Liverpool",
+          "homeTeam": "Coventry City",
+          "awayTeam": "Chelsea",
           "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
+            "Cole Palmer"
           ],
-          "whyWatch": "Hull City vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "NBC",
-            "Universo",
+            "USA Net",
             "Tele",
+            "NBC",
             "Peacock"
           ],
-          "score": 68,
-          "excitement": 3
+          "score": 36,
+          "excitement": 1
         },
         {
-          "id": "espn-401878732",
-          "kickoffUtc": "2026-12-26T20:00Z",
+          "id": "espn-401878735",
+          "kickoffUtc": "2026-12-27T19:00Z",
           "competition": "Premier League",
-          "homeTeam": "Newcastle United",
-          "awayTeam": "Manchester City",
+          "homeTeam": "Crystal Palace",
+          "awayTeam": "Arsenal",
           "starNames": [
-            "Erling Haaland",
-            "Rodri"
+            "Bukayo Saka"
           ],
-          "whyWatch": "Newcastle United vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "NBC",
             "Tele",
-            "Universo",
             "Peacock"
           ],
-          "score": 68,
-          "excitement": 3
+          "score": 36,
+          "excitement": 1
         }
       ]
     },
@@ -98,46 +92,6 @@
       "label": "This Week",
       "description": "Best tracked matches over the next seven days.",
       "matches": [
-        {
-          "id": "espn-401878733",
-          "kickoffUtc": "2026-12-26T17:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Hull City",
-          "awayTeam": "Liverpool",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Hull City vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "NBC",
-            "Universo",
-            "Tele",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401878732",
-          "kickoffUtc": "2026-12-26T20:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Newcastle United",
-          "awayTeam": "Manchester City",
-          "starNames": [
-            "Erling Haaland",
-            "Rodri"
-          ],
-          "whyWatch": "Newcastle United vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
-          "watchUs": [
-            "NBC",
-            "Tele",
-            "Universo",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
         {
           "id": "espn-401879192",
           "kickoffUtc": "2026-12-29T20:15Z",
@@ -172,6 +126,45 @@
           "watchUs": [
             "NBC",
             "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401879181",
+          "kickoffUtc": "2027-01-02T15:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Liverpool",
+          "awayTeam": "Coventry City",
+          "starNames": [
+            "Mohamed Salah",
+            "Florian Wirtz"
+          ],
+          "whyWatch": "Liverpool vs Coventry City features Mohamed Salah, Florian Wirtz for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401882754",
+          "kickoffUtc": "2027-01-02T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Espanyol",
+          "awayTeam": "Barcelona",
+          "starNames": [
+            "Lamine Yamal",
+            "Pedri",
+            "Raphinha",
+            "Robert Lewandowski",
+            "Ferran Torres",
+            "Pau Cubarsi"
+          ],
+          "whyWatch": "Espanyol vs Barcelona features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
           ],
           "score": 68,
           "excitement": 3
@@ -260,6 +253,56 @@
           ],
           "score": 36,
           "excitement": 1
+        },
+        {
+          "id": "espn-401882750",
+          "kickoffUtc": "2027-01-02T13:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Rayo Vallecano",
+          "awayTeam": "Atlético Madrid",
+          "starNames": [
+            "Julian Alvarez"
+          ],
+          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401879185",
+          "kickoffUtc": "2027-01-02T15:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Arsenal",
+          "awayTeam": "Ipswich Town",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401874986",
+          "kickoffUtc": "2027-01-02T19:45Z",
+          "competition": "Serie A",
+          "homeTeam": "Monza",
+          "awayTeam": "AC Milan",
+          "starNames": [
+            "Luka Modric"
+          ],
+          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
         }
       ]
     },
@@ -287,46 +330,6 @@
           ],
           "score": 100,
           "excitement": 5
-        },
-        {
-          "id": "espn-401878733",
-          "kickoffUtc": "2026-12-26T17:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Hull City",
-          "awayTeam": "Liverpool",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Hull City vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "NBC",
-            "Universo",
-            "Tele",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401878732",
-          "kickoffUtc": "2026-12-26T20:00Z",
-          "competition": "Premier League",
-          "homeTeam": "Newcastle United",
-          "awayTeam": "Manchester City",
-          "starNames": [
-            "Erling Haaland",
-            "Rodri"
-          ],
-          "whyWatch": "Newcastle United vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
-          "watchUs": [
-            "NBC",
-            "Tele",
-            "Universo",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
         },
         {
           "id": "espn-401879192",
@@ -1121,6 +1124,23 @@
           "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "ESPN+"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401879160",
+          "kickoffUtc": "2027-01-25T20:00Z",
+          "competition": "Premier League",
+          "homeTeam": "Leeds United",
+          "awayTeam": "Chelsea",
+          "starNames": [
+            "Cole Palmer"
+          ],
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
           ],
           "score": 36,
           "excitement": 1
