@@ -1,15 +1,57 @@
 {
-  "generatedAt": "2026-12-28T23:20:58.004Z",
-  "date": "2026-12-28",
+  "generatedAt": "2026-12-29T20:46:09.952Z",
+  "date": "2026-12-29",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
-  "matches": [],
+  "matches": [
+    {
+      "id": "espn-401879192",
+      "kickoffUtc": "2026-12-29T20:15Z",
+      "competition": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Manchester City",
+      "starNames": [
+        "Erling Haaland",
+        "Rodri"
+      ],
+      "whyWatch": "Everton vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+      "watchUs": [
+        "USA Net",
+        "Universo",
+        "NBC",
+        "Peacock"
+      ],
+      "score": 68,
+      "excitement": 3
+    }
+  ],
   "sections": [
     {
       "id": "today",
       "label": "Today",
       "description": "Tracked matches on today’s slate.",
-      "matches": []
+      "matches": [
+        {
+          "id": "espn-401879192",
+          "kickoffUtc": "2026-12-29T20:15Z",
+          "competition": "Premier League",
+          "homeTeam": "Everton",
+          "awayTeam": "Manchester City",
+          "starNames": [
+            "Erling Haaland",
+            "Rodri"
+          ],
+          "whyWatch": "Everton vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+          "watchUs": [
+            "USA Net",
+            "Universo",
+            "NBC",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        }
+      ]
     },
     {
       "id": "week",
@@ -604,8 +646,26 @@
           "excitement": 3
         },
         {
+          "id": "espn-401882730",
+          "kickoffUtc": "2027-01-16T20:00Z",
+          "competition": "La Liga",
+          "homeTeam": "Málaga",
+          "awayTeam": "Real Madrid",
+          "starNames": [
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Vinicius Junior"
+          ],
+          "whyWatch": "Málaga vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401882733",
-          "kickoffUtc": "2027-01-17T20:00Z",
+          "kickoffUtc": "2027-01-17T15:15Z",
           "competition": "La Liga",
           "homeTeam": "Barcelona",
           "awayTeam": "Elche",
@@ -618,24 +678,6 @@
             "Pau Cubarsi"
           ],
           "whyWatch": "Barcelona vs Elche features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
-          "watchUs": [
-            "ESPN+"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401882730",
-          "kickoffUtc": "2027-01-17T20:00Z",
-          "competition": "La Liga",
-          "homeTeam": "Málaga",
-          "awayTeam": "Real Madrid",
-          "starNames": [
-            "Jude Bellingham",
-            "Kylian Mbappe",
-            "Vinicius Junior"
-          ],
-          "whyWatch": "Málaga vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
           "watchUs": [
             "ESPN+"
           ],
@@ -776,6 +818,47 @@
           "excitement": 3
         },
         {
+          "id": "espn-401915264",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Barcelona",
+          "awayTeam": "Como",
+          "starNames": [
+            "Lamine Yamal",
+            "Pedri",
+            "Raphinha",
+            "Robert Lewandowski",
+            "Ferran Torres",
+            "Pau Cubarsi"
+          ],
+          "whyWatch": "Barcelona vs Como features Lamine Yamal, Pedri, Raphinha, Robert Lewandowski for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401915270",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Shakhtar Donetsk",
+          "awayTeam": "Real Madrid",
+          "starNames": [
+            "Jude Bellingham",
+            "Kylian Mbappe",
+            "Vinicius Junior"
+          ],
+          "whyWatch": "Shakhtar Donetsk vs Real Madrid features Jude Bellingham, Kylian Mbappe, Vinicius Junior for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401915274",
           "kickoffUtc": "2027-01-20T20:00Z",
           "competition": "UEFA Champions League",
@@ -811,6 +894,76 @@
           ],
           "score": 63,
           "excitement": 3
+        },
+        {
+          "id": "espn-401915348",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Bayern Munich",
+          "awayTeam": "Real Betis",
+          "starNames": [
+            "Harry Kane",
+            "Jamal Musiala"
+          ],
+          "whyWatch": "Bayern Munich vs Real Betis features Harry Kane, Jamal Musiala for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "ESPN+"
+          ],
+          "score": 63,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401915353",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Liverpool",
+          "awayTeam": "Lens",
+          "starNames": [
+            "Mohamed Salah",
+            "Florian Wirtz"
+          ],
+          "whyWatch": "Liverpool vs Lens features Mohamed Salah, Florian Wirtz for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "NBC",
+            "Peacock"
+          ],
+          "score": 63,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401915352",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Manchester City",
+          "awayTeam": "Sporting CP",
+          "starNames": [
+            "Erling Haaland",
+            "Rodri"
+          ],
+          "whyWatch": "Manchester City vs Sporting CP features Erling Haaland, Rodri for World Cup fans.",
+          "watchUs": [
+            "Paramount+",
+            "NBC",
+            "Peacock"
+          ],
+          "score": 63,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401946977",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "Brasileirao",
+          "homeTeam": "Athletico-PR",
+          "awayTeam": "Santos",
+          "starNames": [
+            "Neymar"
+          ],
+          "whyWatch": "Worth a look for Neymar, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 41,
+          "excitement": 2
         },
         {
           "id": "espn-401900840",
@@ -1040,7 +1193,7 @@
         },
         {
           "id": "espn-401882736",
-          "kickoffUtc": "2027-01-17T20:00Z",
+          "kickoffUtc": "2027-01-16T15:15Z",
           "competition": "La Liga",
           "homeTeam": "Atlético Madrid",
           "awayTeam": "Real Sociedad",
@@ -1470,6 +1623,90 @@
             "Luka Modric"
           ],
           "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 26,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915346",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Arsenal",
+          "awayTeam": "Sabah FK",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+",
+            "NBC",
+            "Peacock"
+          ],
+          "score": 26,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915347",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Atlético Madrid",
+          "awayTeam": "Fenerbahce",
+          "starNames": [
+            "Julian Alvarez"
+          ],
+          "whyWatch": "Worth a look for Julian Alvarez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+",
+            "ESPN+"
+          ],
+          "score": 26,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915268",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Napoli",
+          "awayTeam": "Viking FK",
+          "starNames": [
+            "Kevin De Bruyne"
+          ],
+          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 26,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915267",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Paris Saint-Germain",
+          "awayTeam": "Galatasaray",
+          "starNames": [
+            "Ousmane Dembele"
+          ],
+          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+",
+            "beIN Sports"
+          ],
+          "score": 26,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915269",
+          "kickoffUtc": "2027-01-27T20:00Z",
+          "competition": "UEFA Champions League",
+          "homeTeam": "Slovan Bratislava",
+          "awayTeam": "Internazionale",
+          "starNames": [
+            "Lautaro Martinez"
+          ],
+          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "Paramount+"
           ],
