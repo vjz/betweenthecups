@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T20:46:09.952Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T23:48:42.828Z",
+  "date": "2026-12-30",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
   "matches": [
     {
-      "id": "espn-401879192",
-      "kickoffUtc": "2026-12-29T20:15Z",
+      "id": "espn-401879194",
+      "kickoffUtc": "2026-12-30T20:15Z",
       "competition": "Premier League",
-      "homeTeam": "Everton",
-      "awayTeam": "Manchester City",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Liverpool",
       "starNames": [
-        "Erling Haaland",
-        "Rodri"
+        "Mohamed Salah",
+        "Florian Wirtz"
       ],
-      "whyWatch": "Everton vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+      "whyWatch": "Aston Villa vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
       "watchUs": [
         "USA Net",
         "Universo",
@@ -23,6 +23,40 @@
       ],
       "score": 68,
       "excitement": 3
+    },
+    {
+      "id": "espn-401879191",
+      "kickoffUtc": "2026-12-30T19:30Z",
+      "competition": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "starNames": [
+        "Bukayo Saka"
+      ],
+      "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+      "watchUs": [
+        "Peacock",
+        "NBC"
+      ],
+      "score": 36,
+      "excitement": 1
+    },
+    {
+      "id": "espn-401879189",
+      "kickoffUtc": "2026-12-30T20:15Z",
+      "competition": "Premier League",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Chelsea",
+      "starNames": [
+        "Cole Palmer"
+      ],
+      "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+      "watchUs": [
+        "Peacock",
+        "NBC"
+      ],
+      "score": 36,
+      "excitement": 1
     }
   ],
   "sections": [
@@ -32,43 +66,16 @@
       "description": "Tracked matches on today’s slate.",
       "matches": [
         {
-          "id": "espn-401879192",
-          "kickoffUtc": "2026-12-29T20:15Z",
+          "id": "espn-401879194",
+          "kickoffUtc": "2026-12-30T20:15Z",
           "competition": "Premier League",
-          "homeTeam": "Everton",
-          "awayTeam": "Manchester City",
+          "homeTeam": "Aston Villa",
+          "awayTeam": "Liverpool",
           "starNames": [
-            "Erling Haaland",
-            "Rodri"
+            "Mohamed Salah",
+            "Florian Wirtz"
           ],
-          "whyWatch": "Everton vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        }
-      ]
-    },
-    {
-      "id": "week",
-      "label": "This Week",
-      "description": "Best tracked matches over the next seven days.",
-      "matches": [
-        {
-          "id": "espn-401879192",
-          "kickoffUtc": "2026-12-29T20:15Z",
-          "competition": "Premier League",
-          "homeTeam": "Everton",
-          "awayTeam": "Manchester City",
-          "starNames": [
-            "Erling Haaland",
-            "Rodri"
-          ],
-          "whyWatch": "Everton vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+          "whyWatch": "Aston Villa vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
             "USA Net",
             "Universo",
@@ -78,6 +85,47 @@
           "score": 68,
           "excitement": 3
         },
+        {
+          "id": "espn-401879191",
+          "kickoffUtc": "2026-12-30T19:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Fulham",
+          "awayTeam": "Arsenal",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Peacock",
+            "NBC"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401879189",
+          "kickoffUtc": "2026-12-30T20:15Z",
+          "competition": "Premier League",
+          "homeTeam": "Ipswich Town",
+          "awayTeam": "Chelsea",
+          "starNames": [
+            "Cole Palmer"
+          ],
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Peacock",
+            "NBC"
+          ],
+          "score": 36,
+          "excitement": 1
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "label": "This Week",
+      "description": "Best tracked matches over the next seven days.",
+      "matches": [
         {
           "id": "espn-401879194",
           "kickoffUtc": "2026-12-30T20:15Z",
@@ -110,6 +158,8 @@
           ],
           "whyWatch": "Liverpool vs Coventry City features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
+            "USA Net",
+            "Tele",
             "NBC",
             "Peacock"
           ],
@@ -168,6 +218,24 @@
             "Rodri"
           ],
           "whyWatch": "Manchester City vs Tottenham Hotspur features Erling Haaland, Rodri for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401878727",
+          "kickoffUtc": "2027-01-05T20:15Z",
+          "competition": "Premier League",
+          "homeTeam": "Sunderland",
+          "awayTeam": "Liverpool",
+          "starNames": [
+            "Mohamed Salah",
+            "Florian Wirtz"
+          ],
+          "whyWatch": "Sunderland vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
             "NBC",
             "Peacock"
@@ -251,8 +319,8 @@
           ],
           "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "NBC",
-            "Peacock"
+            "Peacock",
+            "NBC"
           ],
           "score": 36,
           "excitement": 1
@@ -267,6 +335,23 @@
             "Cole Palmer"
           ],
           "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401879177",
+          "kickoffUtc": "2027-01-05T19:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Arsenal",
+          "awayTeam": "Brentford",
+          "starNames": [
+            "Bukayo Saka"
+          ],
+          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "NBC",
             "Peacock"
@@ -301,6 +386,7 @@
           ],
           "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "CBSSN",
             "Paramount+"
           ],
           "score": 33,
@@ -323,6 +409,22 @@
           "excitement": 1
         },
         {
+          "id": "espn-401875034",
+          "kickoffUtc": "2027-01-05T19:45Z",
+          "competition": "Serie A",
+          "homeTeam": "AC Milan",
+          "awayTeam": "Fiorentina",
+          "starNames": [
+            "Luka Modric"
+          ],
+          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
           "id": "espn-401876359",
           "kickoffUtc": "2027-01-03T19:45Z",
           "competition": "Ligue 1",
@@ -333,6 +435,7 @@
           ],
           "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "beIn Sports",
             "beIN Sports"
           ],
           "score": 31,
@@ -366,26 +469,6 @@
           "excitement": 5
         },
         {
-          "id": "espn-401879192",
-          "kickoffUtc": "2026-12-29T20:15Z",
-          "competition": "Premier League",
-          "homeTeam": "Everton",
-          "awayTeam": "Manchester City",
-          "starNames": [
-            "Erling Haaland",
-            "Rodri"
-          ],
-          "whyWatch": "Everton vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
           "id": "espn-401879194",
           "kickoffUtc": "2026-12-30T20:15Z",
           "competition": "Premier League",
@@ -417,6 +500,8 @@
           ],
           "whyWatch": "Liverpool vs Coventry City features Mohamed Salah, Florian Wirtz for World Cup fans.",
           "watchUs": [
+            "USA Net",
+            "Tele",
             "NBC",
             "Peacock"
           ],
@@ -1083,8 +1168,8 @@
           ],
           "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
           "watchUs": [
-            "NBC",
-            "Peacock"
+            "Peacock",
+            "NBC"
           ],
           "score": 36,
           "excitement": 1
@@ -1284,6 +1369,7 @@
           ],
           "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "CBSSN",
             "Paramount+"
           ],
           "score": 33,
@@ -1508,6 +1594,7 @@
           ],
           "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "beIn Sports",
             "beIN Sports"
           ],
           "score": 31,
@@ -1707,6 +1794,22 @@
             "Lautaro Martinez"
           ],
           "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 26,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401915456",
+          "kickoffUtc": "2027-01-28T20:00Z",
+          "competition": "UEFA Europa League",
+          "homeTeam": "AC Milan",
+          "awayTeam": "Ararat-Armenia",
+          "starNames": [
+            "Luka Modric"
+          ],
+          "whyWatch": "Worth a look for Luka Modric, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "Paramount+"
           ],
