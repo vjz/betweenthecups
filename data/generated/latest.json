@@ -1,151 +1,21 @@
 {
-  "generatedAt": "2026-12-30T23:48:42.828Z",
-  "date": "2026-12-30",
+  "generatedAt": "2026-12-31T20:30:31.512Z",
+  "date": "2026-12-31",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
-  "matches": [
-    {
-      "id": "espn-401879194",
-      "kickoffUtc": "2026-12-30T20:15Z",
-      "competition": "Premier League",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Liverpool",
-      "starNames": [
-        "Mohamed Salah",
-        "Florian Wirtz"
-      ],
-      "whyWatch": "Aston Villa vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
-      "watchUs": [
-        "USA Net",
-        "Universo",
-        "NBC",
-        "Peacock"
-      ],
-      "score": 68,
-      "excitement": 3
-    },
-    {
-      "id": "espn-401879191",
-      "kickoffUtc": "2026-12-30T19:30Z",
-      "competition": "Premier League",
-      "homeTeam": "Fulham",
-      "awayTeam": "Arsenal",
-      "starNames": [
-        "Bukayo Saka"
-      ],
-      "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
-      "watchUs": [
-        "Peacock",
-        "NBC"
-      ],
-      "score": 36,
-      "excitement": 1
-    },
-    {
-      "id": "espn-401879189",
-      "kickoffUtc": "2026-12-30T20:15Z",
-      "competition": "Premier League",
-      "homeTeam": "Ipswich Town",
-      "awayTeam": "Chelsea",
-      "starNames": [
-        "Cole Palmer"
-      ],
-      "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-      "watchUs": [
-        "Peacock",
-        "NBC"
-      ],
-      "score": 36,
-      "excitement": 1
-    }
-  ],
+  "matches": [],
   "sections": [
     {
       "id": "today",
       "label": "Today",
       "description": "Tracked matches on today’s slate.",
-      "matches": [
-        {
-          "id": "espn-401879194",
-          "kickoffUtc": "2026-12-30T20:15Z",
-          "competition": "Premier League",
-          "homeTeam": "Aston Villa",
-          "awayTeam": "Liverpool",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Aston Villa vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
-        {
-          "id": "espn-401879191",
-          "kickoffUtc": "2026-12-30T19:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Fulham",
-          "awayTeam": "Arsenal",
-          "starNames": [
-            "Bukayo Saka"
-          ],
-          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401879189",
-          "kickoffUtc": "2026-12-30T20:15Z",
-          "competition": "Premier League",
-          "homeTeam": "Ipswich Town",
-          "awayTeam": "Chelsea",
-          "starNames": [
-            "Cole Palmer"
-          ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 36,
-          "excitement": 1
-        }
-      ]
+      "matches": []
     },
     {
       "id": "week",
       "label": "This Week",
       "description": "Best tracked matches over the next seven days.",
       "matches": [
-        {
-          "id": "espn-401879194",
-          "kickoffUtc": "2026-12-30T20:15Z",
-          "competition": "Premier League",
-          "homeTeam": "Aston Villa",
-          "awayTeam": "Liverpool",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Aston Villa vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
-        },
         {
           "id": "espn-401879181",
           "kickoffUtc": "2027-01-02T15:00Z",
@@ -244,6 +114,24 @@
           "excitement": 3
         },
         {
+          "id": "espn-401879171",
+          "kickoffUtc": "2027-01-06T20:15Z",
+          "competition": "Premier League",
+          "homeTeam": "Leeds United",
+          "awayTeam": "Manchester City",
+          "starNames": [
+            "Erling Haaland",
+            "Rodri"
+          ],
+          "whyWatch": "Leeds United vs Manchester City features Erling Haaland, Rodri for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401900840",
           "kickoffUtc": "2027-01-01T16:30Z",
           "competition": "Saudi Pro League",
@@ -256,40 +144,6 @@
           "watchUs": [],
           "score": 40,
           "excitement": 2
-        },
-        {
-          "id": "espn-401879191",
-          "kickoffUtc": "2026-12-30T19:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Fulham",
-          "awayTeam": "Arsenal",
-          "starNames": [
-            "Bukayo Saka"
-          ],
-          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401879189",
-          "kickoffUtc": "2026-12-30T20:15Z",
-          "competition": "Premier League",
-          "homeTeam": "Ipswich Town",
-          "awayTeam": "Chelsea",
-          "starNames": [
-            "Cole Palmer"
-          ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 36,
-          "excitement": 1
         },
         {
           "id": "espn-401882750",
@@ -352,6 +206,23 @@
             "Bukayo Saka"
           ],
           "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401879175",
+          "kickoffUtc": "2027-01-06T19:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Crystal Palace",
+          "awayTeam": "Chelsea",
+          "starNames": [
+            "Cole Palmer"
+          ],
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "NBC",
             "Peacock"
@@ -425,6 +296,22 @@
           "excitement": 1
         },
         {
+          "id": "espn-401874778",
+          "kickoffUtc": "2027-01-06T19:45Z",
+          "competition": "Serie A",
+          "homeTeam": "Lazio",
+          "awayTeam": "Internazionale",
+          "starNames": [
+            "Lautaro Martinez"
+          ],
+          "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
           "id": "espn-401876359",
           "kickoffUtc": "2027-01-03T19:45Z",
           "competition": "Ligue 1",
@@ -467,26 +354,6 @@
           ],
           "score": 100,
           "excitement": 5
-        },
-        {
-          "id": "espn-401879194",
-          "kickoffUtc": "2026-12-30T20:15Z",
-          "competition": "Premier League",
-          "homeTeam": "Aston Villa",
-          "awayTeam": "Liverpool",
-          "starNames": [
-            "Mohamed Salah",
-            "Florian Wirtz"
-          ],
-          "whyWatch": "Aston Villa vs Liverpool features Mohamed Salah, Florian Wirtz for World Cup fans.",
-          "watchUs": [
-            "USA Net",
-            "Universo",
-            "NBC",
-            "Peacock"
-          ],
-          "score": 68,
-          "excitement": 3
         },
         {
           "id": "espn-401879181",
@@ -1107,38 +974,18 @@
           "excitement": 2
         },
         {
-          "id": "espn-401879191",
-          "kickoffUtc": "2026-12-30T19:30Z",
-          "competition": "Premier League",
-          "homeTeam": "Fulham",
-          "awayTeam": "Arsenal",
+          "id": "espn-401900429",
+          "kickoffUtc": "2027-01-29T12:40Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Taawoun",
+          "awayTeam": "Al Nassr",
           "starNames": [
-            "Bukayo Saka"
+            "Cristiano Ronaldo"
           ],
-          "whyWatch": "Worth a look for Bukayo Saka, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 36,
-          "excitement": 1
-        },
-        {
-          "id": "espn-401879189",
-          "kickoffUtc": "2026-12-30T20:15Z",
-          "competition": "Premier League",
-          "homeTeam": "Ipswich Town",
-          "awayTeam": "Chelsea",
-          "starNames": [
-            "Cole Palmer"
-          ],
-          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
-          "watchUs": [
-            "Peacock",
-            "NBC"
-          ],
-          "score": 36,
-          "excitement": 1
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
         },
         {
           "id": "espn-401882750",
