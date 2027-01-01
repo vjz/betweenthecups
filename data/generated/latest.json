@@ -1,15 +1,45 @@
 {
-  "generatedAt": "2026-12-31T20:30:31.512Z",
-  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T20:51:05.394Z",
+  "date": "2027-01-01",
   "timezone": "America/Los_Angeles",
   "source": "fixture-api",
-  "matches": [],
+  "matches": [
+    {
+      "id": "espn-401900840",
+      "kickoffUtc": "2027-01-01T16:30Z",
+      "competition": "Saudi Pro League",
+      "homeTeam": "Al Nassr",
+      "awayTeam": "Al Hilal",
+      "starNames": [
+        "Cristiano Ronaldo"
+      ],
+      "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+      "watchUs": [],
+      "score": 40,
+      "excitement": 2
+    }
+  ],
   "sections": [
     {
       "id": "today",
       "label": "Today",
       "description": "Tracked matches on today’s slate.",
-      "matches": []
+      "matches": [
+        {
+          "id": "espn-401900840",
+          "kickoffUtc": "2027-01-01T16:30Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Nassr",
+          "awayTeam": "Al Hilal",
+          "starNames": [
+            "Cristiano Ronaldo"
+          ],
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
+        }
+      ]
     },
     {
       "id": "week",
@@ -89,8 +119,8 @@
           ],
           "whyWatch": "Manchester City vs Tottenham Hotspur features Erling Haaland, Rodri for World Cup fans.",
           "watchUs": [
-            "NBC",
-            "Peacock"
+            "Peacock",
+            "NBC"
           ],
           "score": 68,
           "excitement": 3
@@ -146,6 +176,20 @@
           "excitement": 2
         },
         {
+          "id": "espn-401900836",
+          "kickoffUtc": "2027-01-07T16:30Z",
+          "competition": "Saudi Pro League",
+          "homeTeam": "Al Fateh",
+          "awayTeam": "Al Nassr",
+          "starNames": [
+            "Cristiano Ronaldo"
+          ],
+          "whyWatch": "Worth a look for Cristiano Ronaldo, with matchup quality deciding how high it ranks.",
+          "watchUs": [],
+          "score": 40,
+          "excitement": 2
+        },
+        {
           "id": "espn-401882750",
           "kickoffUtc": "2027-01-02T13:00Z",
           "competition": "La Liga",
@@ -190,6 +234,8 @@
           ],
           "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "USA Net",
+            "Universo",
             "NBC",
             "Peacock"
           ],
@@ -305,6 +351,22 @@
             "Lautaro Martinez"
           ],
           "whyWatch": "Worth a look for Lautaro Martinez, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "Paramount+"
+          ],
+          "score": 33,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401874787",
+          "kickoffUtc": "2027-01-07T19:45Z",
+          "competition": "Serie A",
+          "homeTeam": "Napoli",
+          "awayTeam": "Cagliari",
+          "starNames": [
+            "Kevin De Bruyne"
+          ],
+          "whyWatch": "Worth a look for Kevin De Bruyne, with matchup quality deciding how high it ranks.",
           "watchUs": [
             "Paramount+"
           ],
@@ -428,8 +490,8 @@
           ],
           "whyWatch": "Manchester City vs Tottenham Hotspur features Erling Haaland, Rodri for World Cup fans.",
           "watchUs": [
-            "NBC",
-            "Peacock"
+            "Peacock",
+            "NBC"
           ],
           "score": 68,
           "excitement": 3
@@ -811,6 +873,41 @@
           "excitement": 3
         },
         {
+          "id": "espn-401879155",
+          "kickoffUtc": "2027-01-30T12:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Liverpool",
+          "awayTeam": "Everton",
+          "starNames": [
+            "Mohamed Salah",
+            "Florian Wirtz"
+          ],
+          "whyWatch": "Liverpool vs Everton features Mohamed Salah, Florian Wirtz for World Cup fans.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
+          "id": "espn-401884655",
+          "kickoffUtc": "2027-01-30T17:30Z",
+          "competition": "Bundesliga",
+          "homeTeam": "Bayern Munich",
+          "awayTeam": "Schalke 04",
+          "starNames": [
+            "Harry Kane",
+            "Jamal Musiala"
+          ],
+          "whyWatch": "Bayern Munich vs Schalke 04 features Harry Kane, Jamal Musiala for World Cup fans.",
+          "watchUs": [
+            "ESPN+"
+          ],
+          "score": 68,
+          "excitement": 3
+        },
+        {
           "id": "espn-401915274",
           "kickoffUtc": "2027-01-20T20:00Z",
           "competition": "UEFA Champions League",
@@ -1032,6 +1129,8 @@
           ],
           "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
           "watchUs": [
+            "USA Net",
+            "Universo",
             "NBC",
             "Peacock"
           ],
@@ -1178,6 +1277,23 @@
           "competition": "Premier League",
           "homeTeam": "Leeds United",
           "awayTeam": "Chelsea",
+          "starNames": [
+            "Cole Palmer"
+          ],
+          "whyWatch": "Worth a look for Cole Palmer, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "NBC",
+            "Peacock"
+          ],
+          "score": 36,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401878714",
+          "kickoffUtc": "2027-01-30T17:30Z",
+          "competition": "Premier League",
+          "homeTeam": "Chelsea",
+          "awayTeam": "Nottingham Forest",
           "starNames": [
             "Cole Palmer"
           ],
@@ -1469,6 +1585,22 @@
           "competition": "Ligue 1",
           "homeTeam": "Paris Saint-Germain",
           "awayTeam": "AJ Auxerre",
+          "starNames": [
+            "Ousmane Dembele"
+          ],
+          "whyWatch": "Worth a look for Ousmane Dembele, with matchup quality deciding how high it ranks.",
+          "watchUs": [
+            "beIN Sports"
+          ],
+          "score": 31,
+          "excitement": 1
+        },
+        {
+          "id": "espn-401876335",
+          "kickoffUtc": "2027-01-30T16:15Z",
+          "competition": "Ligue 1",
+          "homeTeam": "AS Monaco",
+          "awayTeam": "Paris Saint-Germain",
           "starNames": [
             "Ousmane Dembele"
           ],
